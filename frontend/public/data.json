@@ -1,17 +1,35 @@
 {
-  "last_updated": "2026-11-29T14:46:16.107087",
-  "total_articles": 31,
-  "overall_sentiment": -0.286,
+  "last_updated": "2026-11-29T23:31:12.736546",
+  "total_articles": 33,
+  "overall_sentiment": -0.265,
   "overall_label": "Negative",
   "daily_stats": [
     {
-      "date": "2026-11-13",
-      "avg_sentiment": 0.159,
+      "date": "2026-10-29",
+      "avg_sentiment": 0.044,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": 0.044
+    },
+    {
+      "date": "2026-11-10",
+      "avg_sentiment": 0.084,
       "article_count": 1,
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.159
+      "moving_avg": 0.064
+    },
+    {
+      "date": "2026-11-13",
+      "avg_sentiment": 0.118,
+      "article_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "moving_avg": 0.082
     },
     {
       "date": "2026-11-21",
@@ -20,7 +38,7 @@
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.126
+      "moving_avg": 0.085
     },
     {
       "date": "2026-11-24",
@@ -29,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 2,
-      "moving_avg": 0.0
+      "moving_avg": 0.017
     },
     {
       "date": "2026-11-25",
@@ -38,7 +56,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.029
+      "moving_avg": -0.005
     },
     {
       "date": "2026-11-26",
@@ -47,7 +65,7 @@
       "positive_count": 1,
       "negative_count": 2,
       "neutral_count": 0,
-      "moving_avg": -0.054
+      "moving_avg": -0.026
     },
     {
       "date": "2026-11-27",
@@ -56,25 +74,25 @@
       "positive_count": 1,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.102
+      "moving_avg": -0.081
     },
     {
       "date": "2026-11-28",
-      "avg_sentiment": -0.506,
-      "article_count": 9,
+      "avg_sentiment": -0.574,
+      "article_count": 8,
       "positive_count": 1,
       "negative_count": 6,
-      "neutral_count": 2,
-      "moving_avg": -0.159
+      "neutral_count": 1,
+      "moving_avg": -0.175
     },
     {
       "date": "2026-11-29",
-      "avg_sentiment": -0.236,
+      "avg_sentiment": -0.239,
       "article_count": 7,
-      "positive_count": 0,
-      "negative_count": 3,
-      "neutral_count": 4,
-      "moving_avg": -0.216
+      "positive_count": 2,
+      "negative_count": 2,
+      "neutral_count": 3,
+      "moving_avg": -0.226
     }
   ],
   "source_stats": [
@@ -85,20 +103,14 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "The New York Times",
-      "avg_sentiment": -0.084,
-      "article_count": 4,
-      "sentiment_label": "Negative"
-    },
-    {
       "source": "CNBC",
-      "avg_sentiment": -0.531,
+      "avg_sentiment": -0.621,
       "article_count": 4,
       "sentiment_label": "Negative"
     },
     {
       "source": "The Guardian",
-      "avg_sentiment": -0.106,
+      "avg_sentiment": -0.101,
       "article_count": 3,
       "sentiment_label": "Negative"
     },
@@ -109,66 +121,78 @@
       "sentiment_label": "Positive"
     },
     {
+      "source": "Reuters",
+      "avg_sentiment": -0.161,
+      "article_count": 3,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "The New York Times",
+      "avg_sentiment": -0.012,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
+    },
+    {
       "source": "TechCrunch",
-      "avg_sentiment": -0.467,
+      "avg_sentiment": -0.525,
       "article_count": 2,
       "sentiment_label": "Negative"
     }
   ],
   "articles": [
     {
-      "headline": "A.I. Is His Wingman",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
-      "published": "2026-11-29T12:16:33",
-      "sentiment_score": -0.008,
-      "sentiment_label": "Neutral",
-      "confidence": 0.93
+      "headline": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+      "published": "2026-11-29T23:03:44",
+      "sentiment_score": -0.846,
+      "sentiment_label": "Negative",
+      "confidence": 0.879
     },
     {
-      "headline": "Opinion | A.I. Zombie Celebrities Are Super Creepy",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BWVFmOXU2bU95dDhab1NHZ09FTmdLVUx0eG95U0h1aTlZMDFXUm1vR2lfNXE0d05wQnc5VzRCN1RiSk5tY1QwaC1RYk5sRTJLQnJHeERLQTVFUFVtVC14N1NoMEdRYndvS0V0aGRObkJFcERyR1R5Wg?oc=5",
-      "published": "2026-11-29T12:00:13",
-      "sentiment_score": -0.296,
+      "headline": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+      "published": "2026-11-29T22:00:05",
+      "sentiment_score": 0.054,
       "sentiment_label": "Neutral",
-      "confidence": 0.66
-    },
-    {
-      "headline": "Who will reap the riches of the AI Gilded Age?",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
-      "published": "2026-11-29T11:00:00",
-      "sentiment_score": 0.041,
-      "sentiment_label": "Neutral",
-      "confidence": 0.9
-    },
-    {
-      "headline": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5",
-      "published": "2026-11-29T10:01:55",
-      "sentiment_score": 0.009,
-      "sentiment_label": "Neutral",
-      "confidence": 0.881
+      "confidence": 0.921
     },
     {
       "headline": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
       "source": "The Guardian",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-      "published": "2026-11-29T06:02:00",
+      "published": "2026-11-29T18:36:00",
       "sentiment_score": -0.043,
       "sentiment_label": "Neutral",
       "confidence": 0.838
     },
     {
-      "headline": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5",
-      "published": "2026-11-29T06:00:02",
-      "sentiment_score": -0.487,
-      "sentiment_label": "Negative",
-      "confidence": 0.525
+      "headline": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1ctTVRGc2F4OU1uQjNrM25NRnAwXzAwc2ZORVFmUk5MMTM4TV9BaGtEWjcyU1F4dWlzSk1HS1RSV3F3N3pPV1c0TXBaMy1GWUhib0xodVR5R25NU1B3b2NFVjhWZ2hMc0tEdktHRjBSalc4WnEyazJRWW16c1hpMElydUYwNzB2djBmckd5WjhuV1BrUmNsUzJfRndEbkFMbnpsRU95NF9URWMwbjhpU2RUd25NbFNtbllB?oc=5",
+      "published": "2026-11-29T18:02:00",
+      "sentiment_score": 0.054,
+      "sentiment_label": "Neutral",
+      "confidence": 0.905
+    },
+    {
+      "headline": "Opinion | Let Celebrities Rest in Peace",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BWVFmOXU2bU95dDhab1NHZ09FTmdLVUx0eG95U0h1aTlZMDFXUm1vR2lfNXE0d05wQnc5VzRCN1RiSk5tY1QwaC1RYk5sRTJLQnJHeERLQTVFUFVtVC14N1NoMEdRYndvS0V0aGRObkJFcERyR1R5Wg?oc=5",
+      "published": "2026-11-29T12:00:14",
+      "sentiment_score": -0.008,
+      "sentiment_label": "Neutral",
+      "confidence": 0.932
+    },
+    {
+      "headline": "A.I. Companies Race for Space in New York, a City That Doesn\u2019t Have Much of It",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+      "published": "2026-11-29T03:06:38",
+      "sentiment_score": -0.016,
+      "sentiment_label": "Neutral",
+      "confidence": 0.919
     },
     {
       "headline": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -180,31 +204,22 @@
       "confidence": 0.879
     },
     {
-      "headline": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
-      "published": "2026-11-28T20:38:25",
-      "sentiment_score": -0.026,
+      "headline": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T18:54:58Z",
+      "sentiment_score": 0.007,
       "sentiment_label": "Neutral",
-      "confidence": 0.922
+      "confidence": 0.938
     },
     {
       "headline": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
       "source": "TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXlkSGhKOTM2S0Fpam5NTHpISGlrT2RIYmg5OTNkRmRZa3BLd09JLUdobmxmXzdBX1lGM3c5VGlLcUEtYWJnZXZYeWlLSXk1cGRJS2VCMjFoZFg1SmJBWllmZXhiU0h6STJhZ29IX0lZVDFWczhQVXltTHRMdFJJN1Z6ZmgzXzNkVXNKUjl6Sl90Y3oyR1pmemtkMzdBS1YxbDBUTHhQLXk?oc=5",
-      "published": "2026-11-28T17:46:47",
-      "sentiment_score": -0.796,
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28T17:46:47Z",
+      "sentiment_score": -0.912,
       "sentiment_label": "Negative",
-      "confidence": 0.814
-    },
-    {
-      "headline": "A.I. Has Upended Math. Is Physics Next?",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
-      "published": "2026-11-28T14:57:48",
-      "sentiment_score": -0.043,
-      "sentiment_label": "Neutral",
-      "confidence": 0.9
+      "confidence": 0.927
     },
     {
       "headline": "AI data center boom strains construction labor across the U.S.",
@@ -353,7 +368,7 @@
     {
       "headline": "Tech Life",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-24T21:00:00",
       "sentiment_score": 0.025,
       "sentiment_label": "Neutral",
@@ -394,6 +409,33 @@
       "sentiment_score": 0.159,
       "sentiment_label": "Neutral",
       "confidence": 0.822
+    },
+    {
+      "headline": "OpenAI launches ChatGPT Wallet, letting AI agents pay for purchases",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjVJaENIMTQ3V1hXQ3pSLUh4SmRkcTdoVEx5el9kTU1fTFBsVVFpaVF5WkpKNTBtX3NYMEE2UEF4V3hkbWhRNzdFREtLZFJtSGtMRTF6RWlfNVowTUktR25NWnRjUEVIUm5TSm9EbE50UWt6cnFIem5XcFBfQWMyUV8xR0w4RWJGalB1TW80OXNsOWJ6RlNGOElzbThzMmt2aDBSTnVaWVliMVNNYXc?oc=5",
+      "published": "2026-11-13T08:00:00",
+      "sentiment_score": 0.078,
+      "sentiment_label": "Neutral",
+      "confidence": 0.894
+    },
+    {
+      "headline": "OpenAI lets businesses claim ChatGPT profiles, adds AI agents for US e-commerce firms",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDdpWXlJb3hWWUhMQ3RPNnJ2MU9YeTFYYWVNdzBJZGoydVFxRDJOY2JPTkhaVWd5Y3ZmUzdVMWxZWGtOcmMyeGxDSndwQTJhMG9rLUgtZmdJQlFXdFd0dGppY05RTWZOMFplQlhUTFY1STNybWJjOW5rcWdkY2drWlRaRjI3NTRGdk5IbXlkeWUtSER5QVc4TnB2b3Vhand3cmY5MGJQZXBIaGhPOUVyU1M4VWZHcEZJVG83ZXM4Nml6aG5HeXc?oc=5",
+      "published": "2026-11-10T08:00:00",
+      "sentiment_score": 0.084,
+      "sentiment_label": "Neutral",
+      "confidence": 0.892
+    },
+    {
+      "headline": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
+      "source": "reutersinstitute.politics.ox.ac.uk",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZyaGxxZHMteEdPS2tOX3pscXc4blNSbWRTNDMtM0c0UUdfUFhydnY4VFBHakNTUUpsRjkyRWhURkpaa3V5cnE0VGlIeVF4eXd5MWVqeFJtQ2VfbXU4SXJROEhOcTR2VkptdkprNy1qN3JTZTdsMFdQOXYwWXBmMU44QU1uTkdBejItdE9EZkoxR2U4a1A1cGxpRHJiaC1sbjA3WndLTUQ3WXI3SkFYUHRyRjlzQThPS0F3UWRB?oc=5",
+      "published": "2026-10-29T07:00:00",
+      "sentiment_score": 0.044,
+      "sentiment_label": "Neutral",
+      "confidence": 0.928
     }
   ]
 }
