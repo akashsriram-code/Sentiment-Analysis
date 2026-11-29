@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T04:39:18.389821",
-  "total_articles": 26,
-  "overall_sentiment": -0.239,
+  "last_updated": "2026-11-29T14:46:16.107087",
+  "total_articles": 31,
+  "overall_sentiment": -0.286,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -42,12 +42,12 @@
     },
     {
       "date": "2026-11-26",
-      "avg_sentiment": -0.014,
-      "article_count": 5,
-      "positive_count": 2,
-      "negative_count": 3,
+      "avg_sentiment": -0.152,
+      "article_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
       "neutral_count": 0,
-      "moving_avg": -0.026
+      "moving_avg": -0.054
     },
     {
       "date": "2026-11-27",
@@ -56,25 +56,25 @@
       "positive_count": 1,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.079
+      "moving_avg": -0.102
     },
     {
       "date": "2026-11-28",
-      "avg_sentiment": -0.434,
-      "article_count": 7,
-      "positive_count": 0,
-      "negative_count": 5,
+      "avg_sentiment": -0.506,
+      "article_count": 9,
+      "positive_count": 1,
+      "negative_count": 6,
       "neutral_count": 2,
-      "moving_avg": -0.129
+      "moving_avg": -0.159
     },
     {
       "date": "2026-11-29",
-      "avg_sentiment": -0.441,
-      "article_count": 2,
+      "avg_sentiment": -0.236,
+      "article_count": 7,
       "positive_count": 0,
-      "negative_count": 1,
-      "neutral_count": 1,
-      "moving_avg": -0.215
+      "negative_count": 3,
+      "neutral_count": 4,
+      "moving_avg": -0.216
     }
   ],
   "source_stats": [
@@ -86,38 +86,89 @@
     },
     {
       "source": "The New York Times",
-      "avg_sentiment": -0.099,
-      "article_count": 3,
+      "avg_sentiment": -0.084,
+      "article_count": 4,
       "sentiment_label": "Negative"
     },
     {
-      "source": "TechCrunch",
-      "avg_sentiment": -0.104,
+      "source": "CNBC",
+      "avg_sentiment": -0.531,
+      "article_count": 4,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "The Guardian",
+      "avg_sentiment": -0.106,
       "article_count": 3,
       "sentiment_label": "Negative"
     },
     {
       "source": "Wired",
-      "avg_sentiment": 0.077,
-      "article_count": 2,
+      "avg_sentiment": 0.113,
+      "article_count": 3,
       "sentiment_label": "Positive"
     },
     {
-      "source": "CNBC",
-      "avg_sentiment": -0.351,
+      "source": "TechCrunch",
+      "avg_sentiment": -0.467,
       "article_count": 2,
       "sentiment_label": "Negative"
     }
   ],
   "articles": [
     {
-      "headline": "A.I. Companies Race for Space in New York, a City That Doesn\u2019t Have Much of It",
+      "headline": "A.I. Is His Wingman",
       "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
-      "published": "2026-11-29T03:06:38",
-      "sentiment_score": -0.016,
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
+      "published": "2026-11-29T12:16:33",
+      "sentiment_score": -0.008,
       "sentiment_label": "Neutral",
-      "confidence": 0.919
+      "confidence": 0.93
+    },
+    {
+      "headline": "Opinion | A.I. Zombie Celebrities Are Super Creepy",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BWVFmOXU2bU95dDhab1NHZ09FTmdLVUx0eG95U0h1aTlZMDFXUm1vR2lfNXE0d05wQnc5VzRCN1RiSk5tY1QwaC1RYk5sRTJLQnJHeERLQTVFUFVtVC14N1NoMEdRYndvS0V0aGRObkJFcERyR1R5Wg?oc=5",
+      "published": "2026-11-29T12:00:13",
+      "sentiment_score": -0.296,
+      "sentiment_label": "Neutral",
+      "confidence": 0.66
+    },
+    {
+      "headline": "Who will reap the riches of the AI Gilded Age?",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
+      "published": "2026-11-29T11:00:00",
+      "sentiment_score": 0.041,
+      "sentiment_label": "Neutral",
+      "confidence": 0.9
+    },
+    {
+      "headline": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5",
+      "published": "2026-11-29T10:01:55",
+      "sentiment_score": 0.009,
+      "sentiment_label": "Neutral",
+      "confidence": 0.881
+    },
+    {
+      "headline": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+      "published": "2026-11-29T06:02:00",
+      "sentiment_score": -0.043,
+      "sentiment_label": "Neutral",
+      "confidence": 0.838
+    },
+    {
+      "headline": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5",
+      "published": "2026-11-29T06:00:02",
+      "sentiment_score": -0.487,
+      "sentiment_label": "Negative",
+      "confidence": 0.525
     },
     {
       "headline": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -156,13 +207,40 @@
       "confidence": 0.9
     },
     {
+      "headline": "AI data center boom strains construction labor across the U.S.",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "published": "2026-11-28T14:00:01Z",
+      "sentiment_score": -0.934,
+      "sentiment_label": "Negative",
+      "confidence": 0.951
+    },
+    {
       "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T11:35:34",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+      "published": "2026-11-28T11:35:34Z",
       "sentiment_score": -0.888,
       "sentiment_label": "Negative",
       "confidence": 0.901
+    },
+    {
+      "headline": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026/",
+      "published": "2026-11-28T08:58:38Z",
+      "sentiment_score": 0.186,
+      "sentiment_label": "Neutral",
+      "confidence": 0.784
+    },
+    {
+      "headline": "OpenAI says Apple pressured suppliers to shun its devices",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
+      "published": "2026-11-28T05:00:22Z",
+      "sentiment_score": -0.94,
+      "sentiment_label": "Negative",
+      "confidence": 0.951
     },
     {
       "headline": "AI labs sitting on \u2018bombshell\u2019 revelations that could cause global chaos, experts believe",
@@ -181,15 +259,6 @@
       "sentiment_score": -0.796,
       "sentiment_label": "Negative",
       "confidence": 0.809
-    },
-    {
-      "headline": "Black Friday shoppers undeterred by inflation and bad weather",
-      "source": "Associated Press",
-      "link": "https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433",
-      "published": "2026-11-28T01:15:49Z",
-      "sentiment_score": -0.175,
-      "sentiment_label": "Negative",
-      "confidence": 0.516
     },
     {
       "headline": "Los Angeles schools block Google\u2019s AI features, consider dropping tech giant\u2019s products",
@@ -244,24 +313,6 @@
       "sentiment_score": -0.862,
       "sentiment_label": "Negative",
       "confidence": 0.895
-    },
-    {
-      "headline": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn't a virtue | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "published": "2026-11-26T16:02:23Z",
-      "sentiment_score": 0.622,
-      "sentiment_label": "Positive",
-      "confidence": 0.634
-    },
-    {
-      "headline": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdm5vVlNYSU1RdnJub1pDc2hpOHhGZWNRWDBubnlHTURaQ3FHSEdXcjFyVkdkLTJyeWJWWHNzU3F0ckdTcHBqcUhtR2tyd3ZXSDVVWHlEVUctRThyLUFmS1FtWnpUYTlKWF9LOGRhR2VobFVVQy0xY0szVEpheHBhZm9kVHhvTjNW?oc=5",
-      "published": "2026-11-26T10:03:47",
-      "sentiment_score": -0.237,
-      "sentiment_label": "Neutral",
-      "confidence": 0.652
     },
     {
       "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
