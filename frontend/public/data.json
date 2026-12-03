@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-02T09:47:23.652919",
-  "total_articles": 35,
-  "overall_sentiment": -0.215,
+  "last_updated": "2026-12-03T14:08:54.661554",
+  "total_articles": 28,
+  "overall_sentiment": -0.116,
   "overall_label": "Negative",
   "daily_stats": [
     {
-      "date": "2026-11-10",
-      "avg_sentiment": 0.084,
+      "date": "2026-10-29",
+      "avg_sentiment": 0.044,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": 0.044
+    },
+    {
+      "date": "2026-11-13",
+      "avg_sentiment": 0.159,
       "article_count": 1,
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.084
-    },
-    {
-      "date": "2026-11-13",
-      "avg_sentiment": 0.118,
-      "article_count": 2,
-      "positive_count": 2,
-      "negative_count": 0,
-      "neutral_count": 0,
-      "moving_avg": 0.101
+      "moving_avg": 0.102
     },
     {
       "date": "2026-11-21",
@@ -32,122 +32,278 @@
       "moving_avg": 0.099
     },
     {
-      "date": "2026-11-25",
-      "avg_sentiment": -0.138,
+      "date": "2026-11-28",
+      "avg_sentiment": -0.315,
       "article_count": 1,
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": 0.039
-    },
-    {
-      "date": "2026-11-28",
-      "avg_sentiment": -0.667,
-      "article_count": 3,
-      "positive_count": 0,
-      "negative_count": 3,
-      "neutral_count": 0,
-      "moving_avg": -0.102
-    },
-    {
-      "date": "2026-11-29",
-      "avg_sentiment": -0.008,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "moving_avg": -0.086
-    },
-    {
-      "date": "2026-11-30",
-      "avg_sentiment": -0.335,
-      "article_count": 11,
-      "positive_count": 2,
-      "negative_count": 8,
-      "neutral_count": 1,
-      "moving_avg": -0.122
+      "moving_avg": -0.005
     },
     {
       "date": "2026-12-01",
-      "avg_sentiment": -0.187,
-      "article_count": 13,
-      "positive_count": 4,
-      "negative_count": 5,
-      "neutral_count": 4,
-      "moving_avg": -0.16
+      "avg_sentiment": -0.2,
+      "article_count": 5,
+      "positive_count": 1,
+      "negative_count": 2,
+      "neutral_count": 2,
+      "moving_avg": -0.044
     },
     {
       "date": "2026-12-02",
-      "avg_sentiment": 0.16,
-      "article_count": 2,
-      "positive_count": 1,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "moving_avg": -0.154
+      "avg_sentiment": -0.121,
+      "article_count": 12,
+      "positive_count": 4,
+      "negative_count": 6,
+      "neutral_count": 2,
+      "moving_avg": -0.056
+    },
+    {
+      "date": "2026-12-03",
+      "avg_sentiment": -0.114,
+      "article_count": 7,
+      "positive_count": 3,
+      "negative_count": 4,
+      "neutral_count": 0,
+      "moving_avg": -0.065
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.374,
-      "article_count": 9,
+      "avg_sentiment": -0.128,
+      "article_count": 7,
       "sentiment_label": "Negative"
     },
     {
-      "source": "Reuters",
-      "avg_sentiment": -0.312,
+      "source": "CNBC",
+      "avg_sentiment": 0.017,
       "article_count": 5,
-      "sentiment_label": "Negative"
+      "sentiment_label": "Neutral"
     },
     {
-      "source": "The New York Times",
-      "avg_sentiment": -0.179,
+      "source": "The Guardian",
+      "avg_sentiment": -0.328,
       "article_count": 4,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
-      "avg_sentiment": -0.091,
+      "avg_sentiment": 0.014,
       "article_count": 4,
-      "sentiment_label": "Negative"
-    },
-    {
-      "source": "The Guardian",
-      "avg_sentiment": -0.2,
-      "article_count": 3,
-      "sentiment_label": "Negative"
-    },
-    {
-      "source": "CNBC",
-      "avg_sentiment": 0.228,
-      "article_count": 2,
-      "sentiment_label": "Positive"
+      "sentiment_label": "Neutral"
     },
     {
       "source": "The Verge",
-      "avg_sentiment": -0.448,
+      "avg_sentiment": -0.277,
+      "article_count": 2,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "Wired",
+      "avg_sentiment": -0.07,
       "article_count": 2,
       "sentiment_label": "Negative"
     }
   ],
   "articles": [
     {
+      "headline": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
+      "published": "2026-12-03T11:00:01",
+      "sentiment_score": 0.058,
+      "sentiment_label": "Neutral",
+      "confidence": 0.894
+    },
+    {
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
+      "published": "2026-12-03T10:52:23",
+      "sentiment_score": -0.15,
+      "sentiment_label": "Neutral",
+      "confidence": 0.677
+    },
+    {
+      "headline": "Trump\u2019s AI Rebrand Has Created a New Domain-Name Gold Rush",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPalhCUnNaYUlOVDVyWVJJMGxRbUFyMkRUTDl6R3VrQTcycGxfeklrZ2pwV211N1JZYUkyQW9MaHduYVNmSUNZRlJPTEdSNnRhY1BTMlFBLTlxZmRDdTAwekRUTFR5aC1FLVRId2p0SjRJU2JGNVdXYW1yeU1uZ2M3YUgxVW43bl83Z2ZVOG5IWWYydDlIZ3BTcnpWeVpLZ3BiS18zRFFTRDJvQk9vTGJaRHNENA?oc=5",
+      "published": "2026-12-03T10:00:02",
+      "sentiment_score": 0.111,
+      "sentiment_label": "Neutral",
+      "confidence": 0.817
+    },
+    {
+      "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:48:56",
+      "sentiment_score": -0.184,
+      "sentiment_label": "Neutral",
+      "confidence": 0.745
+    },
+    {
+      "headline": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+      "published": "2026-12-03T05:28:00",
+      "sentiment_score": -0.501,
+      "sentiment_label": "Negative",
+      "confidence": 0.529
+    },
+    {
+      "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:31:07",
+      "sentiment_score": -0.689,
+      "sentiment_label": "Negative",
+      "confidence": 0.722
+    },
+    {
+      "headline": "'It used to be against my morals': The young defence entrepreneurs",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:08:05",
+      "sentiment_score": 0.559,
+      "sentiment_label": "Positive",
+      "confidence": 0.592
+    },
+    {
+      "headline": "Let me be clear: AI is a national emergency | Bernie Sanders",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTQ5aUNQVWc3SEpwSGNqbGVOWk5FaXlLVFR2aTBZbTIzbWdTS3JsdDUxYkFhOG03SDJHc0hVdm90ZzczRmtQRmtPTWEwUloxWFA0NUJteDdsWU01ZFhSLWpVeHprLTg5WS1RdThVN2M2LVVDd05ad1g3Q2FVdVdPN05kM0VPUmM5TGN0SWQ5SXBSSlpsTWdaRkhOcHI?oc=5",
+      "published": "2026-12-02T21:29:00",
+      "sentiment_score": -0.588,
+      "sentiment_label": "Negative",
+      "confidence": 0.615
+    },
+    {
+      "headline": "Bernie Sanders declares AI \u2018national emergency\u2019 in US Senate speech",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdUeDF1MDR1aU05VGNsQnJiOGJmRzVuNlF6LWs2LVpFZUJzX3pUNHd5dlVWNUZ2dWcyUEJCTXdyYUtVNmtVN21uSUZPYjFwLWE1YmdRYWtqMkNWWGpWR2lYazhWRjNna1BBQUVmcS1OekEzd3ZRWG80RF9EdnFPQkpUbFdYUWxDcXM2UjAyNGdrWk9MaVRad0dtWUN0bDg?oc=5",
+      "published": "2026-12-02T18:50:00",
+      "sentiment_score": -0.236,
+      "sentiment_label": "Neutral",
+      "confidence": 0.679
+    },
+    {
+      "headline": "Canada warns some public websites may go offline after AI cyber threats",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T17:43:28",
+      "sentiment_score": -0.95,
+      "sentiment_label": "Negative",
+      "confidence": 0.961
+    },
+    {
+      "headline": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5",
+      "published": "2026-12-02T15:35:00",
+      "sentiment_score": -0.174,
+      "sentiment_label": "Neutral",
+      "confidence": 0.75
+    },
+    {
+      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekVsd2FQbU9oSHBsVUpfWmpFVWlhLVpZMlhfZV85ZmJ3c2pocHhLSFpUY2wwbllQTFNRbl9wOXljaTBiYTdwVm9iZzMybTdIN0Z5azRnYWRiaWRvTnVfM2ZiUmp4N2w3aExVcVQxU2NCMnpBSlhMbVpYaG1HWl9vbVlGcWlRYkxTT0FXbWlldVM1QWw4Q0syYnFIeTBEeHc0eVE?oc=5",
+      "published": "2026-12-02T14:30:00",
+      "sentiment_score": -0.568,
+      "sentiment_label": "Negative",
+      "confidence": 0.658
+    },
+    {
+      "headline": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "published": "2026-12-02T13:02:31Z",
+      "sentiment_score": 0.441,
+      "sentiment_label": "Positive",
+      "confidence": 0.534
+    },
+    {
+      "headline": "Motional goes driverless in Las Vegas | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "published": "2026-12-02T13:02:30Z",
+      "sentiment_score": 0.303,
+      "sentiment_label": "Neutral",
+      "confidence": 0.679
+    },
+    {
+      "headline": "2026 CNBC CFO Council Summit: Live updates and news",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "published": "2026-12-02T13:00:01Z",
+      "sentiment_score": 0.009,
+      "sentiment_label": "Neutral",
+      "confidence": 0.935
+    },
+    {
+      "headline": "The 15 Best Books on Kindle+ Right Now",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
+      "published": "2026-12-02T11:30:00Z",
+      "sentiment_score": 0.031,
+      "sentiment_label": "Neutral",
+      "confidence": 0.92
+    },
+    {
+      "headline": "Investing world mourns the loss of Warren Buffett",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+      "published": "2026-12-02T11:22:25Z",
+      "sentiment_score": 0.186,
+      "sentiment_label": "Neutral",
+      "confidence": 0.787
+    },
+    {
+      "headline": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "published": "2026-12-02T11:00:00Z",
+      "sentiment_score": -0.172,
+      "sentiment_label": "Neutral",
+      "confidence": 0.773
+    },
+    {
       "headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T07:15:18",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+      "published": "2026-12-02T07:15:18Z",
       "sentiment_score": 0.272,
       "sentiment_label": "Neutral",
       "confidence": 0.702
     },
     {
-      "headline": "South Korea to introduce public AI service on December 15, minister says",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzlGVW5uVGxsTDB5ZzlMaFpSOWFGRElXOXRYSmxGZTYzb3lfQ2owS2t1OG4wR0ZnZDVwTHprc3gzUlZkQVVIaFhtT2FTSF9MVWg1TDBUN0xLcFRKQVl5dzFYRUZpU0p3V2RhcUV0WTdQNm1XWkRyTWxSd2FIOFBDNlN4UDJQTVZKb0hxZHVHd1YwOHRIcVpfalNfWGRPU3BfdVhQdDV5VkxaNERpV1h4anlFajJDLUt5Sl8zTg?oc=5",
-      "published": "2026-12-02T02:24:00",
-      "sentiment_score": 0.048,
+      "headline": "You can now use Claude by talking to your Apple Watch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "published": "2026-12-01T23:25:16Z",
+      "sentiment_score": 0.103,
       "sentiment_label": "Neutral",
-      "confidence": 0.923
+      "confidence": 0.876
+    },
+    {
+      "headline": "Google will allow you to opt out of AI training without losing your search history",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "published": "2026-12-01T22:16:34Z",
+      "sentiment_score": 0.013,
+      "sentiment_label": "Neutral",
+      "confidence": 0.879
+    },
+    {
+      "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "published": "2026-12-01T21:23:27Z",
+      "sentiment_score": -0.791,
+      "sentiment_label": "Negative",
+      "confidence": 0.808
     },
     {
       "headline": "Tech Life",
@@ -159,229 +315,13 @@
       "confidence": 0.919
     },
     {
-      "headline": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5",
-      "published": "2026-12-01T20:00:00",
-      "sentiment_score": 0.121,
-      "sentiment_label": "Neutral",
-      "confidence": 0.833
-    },
-    {
-      "headline": "Canada warns some public websites may go offline after AI cyber threats",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T19:35:47",
-      "sentiment_score": -0.944,
-      "sentiment_label": "Negative",
-      "confidence": 0.958
-    },
-    {
-      "headline": "OpenAI\u2019s Cash Burn to Hit $45 Billion in 2026, Information Says",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTDdreWVmMzFVaDNpV1JlVmZPVlN6MmxieFV0cmNMeTZrcUxsTE5KemdRS1owUVktWmNUQXZTRVc5QjBBNS0tcFpIRDFXbEdiOWFmdHViOXZ1MVNFU2I3N05IQ0ZRMlgyVmZOUXNvSlBBQW5BYTNtZlZLX1U1LVVPM1pTOEJTQnVxeVZEUFB1VHp4emRuMkozbTM4V2FGWmo3MXd5bmxrZmYxaFFocFI0Z2d3?oc=5",
-      "published": "2026-12-01T18:57:08",
-      "sentiment_score": -0.011,
-      "sentiment_label": "Neutral",
-      "confidence": 0.752
-    },
-    {
-      "headline": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "published": "2026-12-01T17:55:00",
-      "sentiment_score": -0.705,
-      "sentiment_label": "Negative",
-      "confidence": 0.729
-    },
-    {
-      "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "source": "WIRED",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SZGcxMnZhV2U3cC1EZk1xbjVjaU5xT2dmYjlTZDZxWU5iYi15Q2c1SHZnbWpDYWpodVppMmFjNmZQVkEyWVE4Sng0ZGNtc1g0em5uNjhIRzQzdFRWd0NNb2xPSzh1UV9Yd2VlM2VRMHh1eVk2?oc=5",
-      "published": "2026-12-01T14:00:00",
-      "sentiment_score": 0.012,
-      "sentiment_label": "Neutral",
-      "confidence": 0.925
-    },
-    {
-      "headline": "\u2018Why are people\u2019s bowels in an uproar?\u2019 David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0JKS3hFY3VFZUhMcXhHdEdPek51Q21YLXpfT3d6NmhQTXJ2MWdkSmEwR1Bld0txbVJwWGE5cl9fSWRiZ3N6aUlIc3doaElxYTNhVktUclNfQ0VsZTloQUo3LTJMOHl6VXMyWVdiYm8xLWVvZXQ1UUNWVWZQc2ZyUDEtTGIycFFITy00alpMTDVMWWdvSUd5WTI0MWctM284?oc=5",
-      "published": "2026-12-01T13:01:00",
-      "sentiment_score": -0.407,
-      "sentiment_label": "Neutral",
-      "confidence": 0.506
-    },
-    {
-      "headline": "How Harvard Math Students Are Using A.I.",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzhpdFl3cW1QVU5TUzg0TDUwd1dqNmFNQ0phVDNvNVNaN3pILUVMaGRSUDdqc3FENGZUZWJFaGFpeFp4WVFZV085LTRaNk9DTmR1OWxPUzgzazZzNG4zQTVPMC1xYl9UTDhYXy1SZ2xHS1lycVdBMmlWQWNBaHpOeWE4MVBaRHRaMWNZcFZsSTJHdFNObmZfLWpZWEltUjFu?oc=5",
-      "published": "2026-12-01T10:00:19",
-      "sentiment_score": 0.005,
-      "sentiment_label": "Neutral",
-      "confidence": 0.939
-    },
-    {
-      "headline": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T08:40:34",
-      "sentiment_score": -0.74,
-      "sentiment_label": "Negative",
-      "confidence": 0.791
-    },
-    {
-      "headline": "India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "published": "2026-12-01T08:31:32Z",
-      "sentiment_score": 0.559,
-      "sentiment_label": "Positive",
-      "confidence": 0.606
-    },
-    {
-      "headline": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
+      "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
       "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "published": "2026-12-01T06:00:01Z",
-      "sentiment_score": 0.298,
+      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "published": "2026-12-01T17:45:01Z",
+      "sentiment_score": -0.325,
       "sentiment_label": "Neutral",
-      "confidence": 0.687
-    },
-    {
-      "headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
-      "published": "2026-12-01T05:12:00",
-      "sentiment_score": -0.903,
-      "sentiment_label": "Negative",
-      "confidence": 0.919
-    },
-    {
-      "headline": "Why \u2018Aqua Splash\u2019 Is Pantone\u2019s 2027 Color of the Year",
-      "source": "Time",
-      "link": "https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/",
-      "published": "2026-12-01T05:00:07Z",
-      "sentiment_score": 0.276,
-      "sentiment_label": "Neutral",
-      "confidence": 0.703
-    },
-    {
-      "headline": "US judge balks at lawyer using AI to answer questions in court",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
-      "published": "2026-11-30T23:59:00",
-      "sentiment_score": -0.866,
-      "sentiment_label": "Negative",
-      "confidence": 0.882
-    },
-    {
-      "headline": "'Slopaganda' named Oxford word of the year 2026",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo",
-      "published": "2026-11-30T22:02:59Z",
-      "sentiment_score": -0.141,
-      "sentiment_label": "Neutral",
-      "confidence": 0.819
-    },
-    {
-      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "published": "2026-11-30T19:14:07Z",
-      "sentiment_score": -0.736,
-      "sentiment_label": "Negative",
-      "confidence": 0.762
-    },
-    {
-      "headline": "DWP cyber attack likely carried out using AI, says Burnham",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T18:23:03",
-      "sentiment_score": -0.905,
-      "sentiment_label": "Negative",
-      "confidence": 0.914
-    },
-    {
-      "headline": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "published": "2026-11-30T17:02:31Z",
-      "sentiment_score": 0.157,
-      "sentiment_label": "Neutral",
-      "confidence": 0.822
-    },
-    {
-      "headline": "Google backtracks on controversial AI training policy | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "published": "2026-11-30T16:52:07Z",
-      "sentiment_score": -0.944,
-      "sentiment_label": "Negative",
-      "confidence": 0.955
-    },
-    {
-      "headline": "Best Cyber Monday Espresso Machine Deals: Up to 38% Off (2026)",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/",
-      "published": "2026-11-30T14:33:21Z",
-      "sentiment_score": 0.189,
-      "sentiment_label": "Neutral",
-      "confidence": 0.78
-    },
-    {
-      "headline": "Grindr\u2019s CEO says straight dating apps are doing it wrong",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview",
-      "published": "2026-11-30T14:32:37Z",
-      "sentiment_score": -0.16,
-      "sentiment_label": "Neutral",
-      "confidence": 0.736
-    },
-    {
-      "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:17:10",
-      "sentiment_score": -0.208,
-      "sentiment_label": "Neutral",
-      "confidence": 0.74
-    },
-    {
-      "headline": "From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnRfVm5MMko3SUFUOFJzUTdaODFrT09pWWlqSkczNWUxWWRmcmMwVjNBcld2SlA3U085bGYzMEw0Y1FUXzYzUExWSVRVUFNQUi1qcDlBR1pjMzNZV2gwNTV4bmhDMFN0SGs5NXFFcTljSWJRQnNPZElqOF9fTHh3TDZpQ3ZMTkk1V0tpVGE1UnVlbHZrZVpHd2ZmUHV2eGJvaTJCWThoeXU2N28?oc=5",
-      "published": "2026-11-30T05:00:02",
-      "sentiment_score": -0.008,
-      "sentiment_label": "Neutral",
-      "confidence": 0.945
-    },
-    {
-      "headline": "Disregarding Trump criticism, Fox host refers to \u2018AI\u2019 instead of \u2018super intelligence\u2019",
-      "source": "The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
-      "published": "2026-11-30T03:30:00",
-      "sentiment_score": -0.061,
-      "sentiment_label": "Neutral",
-      "confidence": 0.891
-    },
-    {
-      "headline": "A.I. Is His Wingman",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
-      "published": "2026-11-29T10:00:08",
-      "sentiment_score": -0.008,
-      "sentiment_label": "Neutral",
-      "confidence": 0.93
-    },
-    {
-      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-      "published": "2026-11-28T11:35:34",
-      "sentiment_score": -0.89,
-      "sentiment_label": "Negative",
-      "confidence": 0.904
+      "confidence": 0.574
     },
     {
       "headline": "AI labs sitting on \u2018bombshell\u2019 revelations that could cause global chaos, experts believe",
@@ -393,24 +333,6 @@
       "confidence": 0.626
     },
     {
-      "headline": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T01:30:50",
-      "sentiment_score": -0.796,
-      "sentiment_label": "Negative",
-      "confidence": 0.809
-    },
-    {
-      "headline": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "source": "TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWZET3dOcDNPZ1c3bnhSaGh6SkdXeGItdEl0dUNmbzVVZlhhSV8wZ1p0OTN5RDlfUXRZV3NMSXNnV2FxYXdVRWY5UnJZZ2FxbkVXNlFkWFFabHNfRTl2ZXJ5ZFVRd0prUkE0OFRYYktyVGNBemZkSGJZbXUzOVljaEtBdEhIT2Vydkhab2h1cFc0NDJyNVZMb29BQ3U2bUh3N2NETVpyenBmVVpRclBCWnpscjUwUQ?oc=5",
-      "published": "2026-11-25T20:03:27",
-      "sentiment_score": -0.138,
-      "sentiment_label": "Neutral",
-      "confidence": 0.766
-    },
-    {
       "headline": "Tech Now",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
@@ -418,15 +340,6 @@
       "sentiment_score": 0.094,
       "sentiment_label": "Neutral",
       "confidence": 0.881
-    },
-    {
-      "headline": "OpenAI launches ChatGPT Wallet, letting AI agents pay for purchases",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjVJaENIMTQ3V1hXQ3pSLUh4SmRkcTdoVEx5el9kTU1fTFBsVVFpaVF5WkpKNTBtX3NYMEE2UEF4V3hkbWhRNzdFREtLZFJtSGtMRTF6RWlfNVowTUktR25NWnRjUEVIUm5TSm9EbE50UWt6cnFIem5XcFBfQWMyUV8xR0w4RWJGalB1TW80OXNsOWJ6RlNGOElzbThzMmt2aDBSTnVaWVliMVNNYXc?oc=5",
-      "published": "2026-11-13T08:00:00",
-      "sentiment_score": 0.078,
-      "sentiment_label": "Neutral",
-      "confidence": 0.894
     },
     {
       "headline": "OpenAI launches ChatGPT Wallet, allowing its 'dots' AI agents to make purchases for users",
@@ -438,13 +351,13 @@
       "confidence": 0.822
     },
     {
-      "headline": "OpenAI lets businesses claim ChatGPT profiles, adds AI agents for US e-commerce firms",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDdpWXlJb3hWWUhMQ3RPNnJ2MU9YeTFYYWVNdzBJZGoydVFxRDJOY2JPTkhaVWd5Y3ZmUzdVMWxZWGtOcmMyeGxDSndwQTJhMG9rLUgtZmdJQlFXdFd0dGppY05RTWZOMFplQlhUTFY1STNybWJjOW5rcWdkY2drWlRaRjI3NTRGdk5IbXlkeWUtSER5QVc4TnB2b3Vhand3cmY5MGJQZXBIaGhPOUVyU1M4VWZHcEZJVG83ZXM4Nml6aG5HeXc?oc=5",
-      "published": "2026-11-10T08:00:00",
-      "sentiment_score": 0.084,
+      "headline": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
+      "source": "reutersinstitute.politics.ox.ac.uk",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZyaGxxZHMteEdPS2tOX3pscXc4blNSbWRTNDMtM0c0UUdfUFhydnY4VFBHakNTUUpsRjkyRWhURkpaa3V5cnE0VGlIeVF4eXd5MWVqeFJtQ2VfbXU4SXJROEhOcTR2VkptdkprNy1qN3JTZTdsMFdQOXYwWXBmMU44QU1uTkdBejItdE9EZkoxR2U4a1A1cGxpRHJiaC1sbjA3WndLTUQ3WXI3SkFYUHRyRjlzQThPS0F3UWRB?oc=5",
+      "published": "2026-10-29T07:00:00",
+      "sentiment_score": 0.044,
       "sentiment_label": "Neutral",
-      "confidence": 0.892
+      "confidence": 0.928
     }
   ]
 }
