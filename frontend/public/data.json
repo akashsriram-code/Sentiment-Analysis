@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-06T23:45:51.523707",
-  "total_articles": 38,
-  "overall_sentiment": -0.271,
+  "last_updated": "2026-12-07T05:14:35.241690",
+  "total_articles": 36,
+  "overall_sentiment": -0.264,
   "overall_label": "Negative",
   "daily_stats": [
     {
       "date": "2026-11-13",
-      "avg_sentiment": 0.118,
-      "article_count": 2,
-      "positive_count": 2,
+      "avg_sentiment": 0.078,
+      "article_count": 1,
+      "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.118
+      "moving_avg": 0.078
     },
     {
       "date": "2026-11-21",
@@ -20,7 +20,7 @@
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.106
+      "moving_avg": 0.086
     },
     {
       "date": "2026-11-25",
@@ -29,7 +29,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": 0.025
+      "moving_avg": 0.011
     },
     {
       "date": "2026-11-28",
@@ -38,7 +38,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.06
+      "moving_avg": -0.07
     },
     {
       "date": "2026-12-01",
@@ -47,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": -0.048
+      "moving_avg": -0.056
     },
     {
       "date": "2026-12-02",
@@ -56,61 +56,55 @@
       "positive_count": 1,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.081
-    },
-    {
-      "date": "2026-12-03",
-      "avg_sentiment": 0.0,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "moving_avg": -0.069
+      "moving_avg": -0.088
     },
     {
       "date": "2026-12-04",
-      "avg_sentiment": -0.227,
-      "article_count": 11,
-      "positive_count": 4,
-      "negative_count": 7,
+      "avg_sentiment": -0.277,
+      "article_count": 9,
+      "positive_count": 3,
+      "negative_count": 6,
       "neutral_count": 0,
-      "moving_avg": -0.119
+      "moving_avg": -0.115
     },
     {
       "date": "2026-12-05",
-      "avg_sentiment": -0.478,
-      "article_count": 15,
+      "avg_sentiment": -0.444,
+      "article_count": 14,
       "positive_count": 1,
-      "negative_count": 12,
+      "negative_count": 11,
       "neutral_count": 2,
-      "moving_avg": -0.2
+      "moving_avg": -0.189
     },
     {
       "date": "2026-12-06",
-      "avg_sentiment": 0.003,
-      "article_count": 3,
+      "avg_sentiment": -0.125,
+      "article_count": 5,
       "positive_count": 1,
-      "negative_count": 1,
-      "neutral_count": 1,
-      "moving_avg": -0.18
+      "negative_count": 2,
+      "neutral_count": 2,
+      "moving_avg": -0.221
+    },
+    {
+      "date": "2026-12-07",
+      "avg_sentiment": 0.62,
+      "article_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "moving_avg": -0.112
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.397,
-      "article_count": 12,
+      "avg_sentiment": -0.317,
+      "article_count": 15,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
       "avg_sentiment": -0.156,
-      "article_count": 5,
-      "sentiment_label": "Negative"
-    },
-    {
-      "source": "CNBC",
-      "avg_sentiment": -0.425,
       "article_count": 5,
       "sentiment_label": "Negative"
     },
@@ -127,19 +121,22 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "Bloomberg",
-      "avg_sentiment": -0.433,
+      "source": "CNBC",
+      "avg_sentiment": -0.703,
       "article_count": 2,
       "sentiment_label": "Negative"
-    },
-    {
-      "source": "Reuters",
-      "avg_sentiment": -0.004,
-      "article_count": 2,
-      "sentiment_label": "Neutral"
     }
   ],
   "articles": [
+    {
+      "headline": "India wants to be a chip powerhouse. What's standing in its way?",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T00:28:13",
+      "sentiment_score": 0.62,
+      "sentiment_label": "Positive",
+      "confidence": 0.639
+    },
     {
       "headline": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
       "source": "TechCrunch",
@@ -150,15 +147,6 @@
       "confidence": 0.728
     },
     {
-      "headline": "What Should AI Guardrails Look Like? A Guide to the Proposals",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYU43VWRoQmtkV2s4S1VQaF9fNWxIOFlvbFZsOFJIMW5UeFpzNVAxR3BUa1FSYmYxRC1EdldCUUpRYU5BOVh3UUY3VmZ5UkRVOU9WLVo3QjJTZ3dWbnhlMkM2WjktTEdwSkRxU2k1UFhnU1VIX0JMUVg1Um9yZ1JtM3NsdXpUVHZsZ3BDb2pDVkV6clEwamU5dGk1WUI5cjJPOGp1MXloVkZOSXJZTml1alNzSFNVRnlEQ0k3dGNfMThLRFk?oc=5",
-      "published": "2026-12-06T16:00:30",
-      "sentiment_score": 0.021,
-      "sentiment_label": "Neutral",
-      "confidence": 0.937
-    },
-    {
       "headline": "Gov't to provide free access to paid versions of generative AI services for university students",
       "source": "Yonhap News Agency",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yY2tiX3hMQy1yY2U5MzdIWXd4X0lyd0pTQTZmRkJOaEJBWVVrdGRyZDJJbE0wMm9mR1Y0NUxmU1l3LTluZUZKR2pUSG9zNzJ3clQyTTZnY2lNdw?oc=5",
@@ -166,6 +154,33 @@
       "sentiment_score": 0.162,
       "sentiment_label": "Neutral",
       "confidence": 0.821
+    },
+    {
+      "headline": "Jensen Huang's Senate grilling may be just a preview for what Big Tech has coming",
+      "source": "BBC News",
+      "link": "https://www.bbc.com/news/articles/cmlywz07290po",
+      "published": "2026-12-06T01:04:43Z",
+      "sentiment_score": -0.644,
+      "sentiment_label": "Negative",
+      "confidence": 0.685
+    },
+    {
+      "headline": "Hits, misses and hidden gems - the games that made 2026",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "published": "2026-12-06T00:37:46Z",
+      "sentiment_score": 0.015,
+      "sentiment_label": "Neutral",
+      "confidence": 0.92
+    },
+    {
+      "headline": "I let an AI agent organise my life and it became weirdly protective of me",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "published": "2026-12-06T00:28:18Z",
+      "sentiment_score": 0.013,
+      "sentiment_label": "Neutral",
+      "confidence": 0.92
     },
     {
       "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -238,15 +253,6 @@
       "sentiment_score": 0.013,
       "sentiment_label": "Neutral",
       "confidence": 0.947
-    },
-    {
-      "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "published": "2026-12-05T15:23:35Z",
-      "sentiment_score": -0.956,
-      "sentiment_label": "Negative",
-      "confidence": 0.971
     },
     {
       "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -330,15 +336,6 @@
       "confidence": 0.806
     },
     {
-      "headline": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "published": "2026-12-04T20:12:02Z",
-      "sentiment_score": 0.077,
-      "sentiment_label": "Neutral",
-      "confidence": 0.863
-    },
-    {
       "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
@@ -384,15 +381,6 @@
       "confidence": 0.877
     },
     {
-      "headline": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-      "published": "2026-12-04T05:39:00",
-      "sentiment_score": -0.086,
-      "sentiment_label": "Neutral",
-      "confidence": 0.776
-    },
-    {
       "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
@@ -400,15 +388,6 @@
       "sentiment_score": 0.778,
       "sentiment_label": "Positive",
       "confidence": 0.801
-    },
-    {
-      "headline": "China seeks to regulate relationships between humans and robots",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T18:53:03",
-      "sentiment_score": -0.0,
-      "sentiment_label": "Neutral",
-      "confidence": 0.895
     },
     {
       "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -431,7 +410,7 @@
     {
       "headline": "Tech Life",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T20:30:00",
       "sentiment_score": 0.002,
       "sentiment_label": "Neutral",
@@ -472,15 +451,6 @@
       "sentiment_score": 0.078,
       "sentiment_label": "Neutral",
       "confidence": 0.894
-    },
-    {
-      "headline": "OpenAI launches ChatGPT Wallet, allowing its 'dots' AI agents to make purchases for users",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wYUx6c1hJYlJuVVB3MUMxT3ViR21IZWdtXy1RbkQ3c1FGeDVzM2E0VHRNVllGN01FTGFSaURNeS1oUC1leTQ3N05fV0VQR3JvdWJYMjYyNXU2TTZLY00tZU5nbGZfQlBxYnVWaEFGcF9uMTBlR0UtY1d2Sm3SAYIBQVVfeXFMTlhoeUVjNE1xSkN3X09HRDVzOG9qWWh5NU5ILVhhMUFvMDF2N3FBUXg5dEZpTHhwdDMxbGhmSkxMUnBoZHkyMzFfcDRMcWJBcmY3VHhYYVVLNUZ1bnhzYjlPTEt3UDk0Vi1Hdm5vOWN3WHhCQVN3UXZaRjFkVHpZd2R1QQ?oc=5",
-      "published": "2026-11-13T08:00:00",
-      "sentiment_score": 0.159,
-      "sentiment_label": "Neutral",
-      "confidence": 0.822
     }
   ]
 }
