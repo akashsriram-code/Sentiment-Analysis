@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18T17:07:46.232892",
-  "total_articles": 35,
-  "overall_sentiment": -0.135,
+  "last_updated": "2026-12-18T21:27:35.172364",
+  "total_articles": 40,
+  "overall_sentiment": -0.138,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -15,12 +15,12 @@
     },
     {
       "date": "2026-12-14",
-      "avg_sentiment": 0.196,
+      "avg_sentiment": 0.15,
       "article_count": 1,
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.145
+      "moving_avg": 0.122
     },
     {
       "date": "2026-12-15",
@@ -29,63 +29,96 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.164
+      "moving_avg": -0.18
     },
     {
       "date": "2026-12-16",
-      "avg_sentiment": 0.203,
-      "article_count": 4,
-      "positive_count": 2,
-      "negative_count": 1,
-      "neutral_count": 1,
-      "moving_avg": -0.072
+      "avg_sentiment": 0.008,
+      "article_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "neutral_count": 0,
+      "moving_avg": -0.133
     },
     {
       "date": "2026-12-17",
-      "avg_sentiment": -0.213,
-      "article_count": 18,
-      "positive_count": 6,
+      "avg_sentiment": -0.14,
+      "article_count": 24,
+      "positive_count": 8,
       "negative_count": 10,
-      "neutral_count": 2,
-      "moving_avg": -0.101
+      "neutral_count": 6,
+      "moving_avg": -0.134
     },
     {
       "date": "2026-12-18",
-      "avg_sentiment": -0.121,
+      "avg_sentiment": -0.166,
       "article_count": 10,
-      "positive_count": 5,
+      "positive_count": 4,
       "negative_count": 3,
-      "neutral_count": 2,
-      "moving_avg": -0.104
+      "neutral_count": 3,
+      "moving_avg": -0.14
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.398,
+      "avg_sentiment": -0.416,
       "article_count": 11,
       "sentiment_label": "Negative"
     },
     {
-      "source": "CNBC",
-      "avg_sentiment": -0.124,
-      "article_count": 6,
-      "sentiment_label": "Negative"
-    },
-    {
       "source": "TechCrunch",
-      "avg_sentiment": 0.323,
-      "article_count": 5,
+      "avg_sentiment": 0.091,
+      "article_count": 8,
       "sentiment_label": "Positive"
     },
     {
+      "source": "CNBC",
+      "avg_sentiment": -0.029,
+      "article_count": 5,
+      "sentiment_label": "Neutral"
+    },
+    {
+      "source": "Wired",
+      "avg_sentiment": 0.005,
+      "article_count": 4,
+      "sentiment_label": "Neutral"
+    },
+    {
       "source": "The Verge",
-      "avg_sentiment": 0.037,
+      "avg_sentiment": 0.033,
       "article_count": 3,
       "sentiment_label": "Neutral"
     }
   ],
   "articles": [
+    {
+      "headline": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "published": "2026-12-18T20:21:00",
+      "sentiment_score": -0.888,
+      "sentiment_label": "Negative",
+      "confidence": 0.9
+    },
+    {
+      "headline": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "published": "2026-12-18T20:04:00",
+      "sentiment_score": 0.006,
+      "sentiment_label": "Neutral",
+      "confidence": 0.902
+    },
+    {
+      "headline": "007 will return - James Bond game sequel revealed to be in the works",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T18:08:57",
+      "sentiment_score": 0.115,
+      "sentiment_label": "Neutral",
+      "confidence": 0.854
+    },
     {
       "headline": "World\u2019s most energy-efficient billion-parameter large language model uses brain-inspired chips - UC Santa Cruz",
       "source": "News",
@@ -94,15 +127,6 @@
       "sentiment_score": 0.051,
       "sentiment_label": "Neutral",
       "confidence": 0.912
-    },
-    {
-      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "published": "2026-12-18T16:00:01",
-      "sentiment_score": 0.296,
-      "sentiment_label": "Neutral",
-      "confidence": 0.669
     },
     {
       "headline": "OpenAI adds live video chat to ChatGPT",
@@ -123,15 +147,6 @@
       "confidence": 0.951
     },
     {
-      "headline": "007 will return - James Bond game sequel revealed to be in the works",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:00:56",
-      "sentiment_score": 0.115,
-      "sentiment_label": "Neutral",
-      "confidence": 0.854
-    },
-    {
       "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -148,15 +163,6 @@
       "sentiment_score": -0.001,
       "sentiment_label": "Neutral",
       "confidence": 0.929
-    },
-    {
-      "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-      "published": "2026-12-18T06:14:56",
-      "sentiment_score": -0.734,
-      "sentiment_label": "Negative",
-      "confidence": 0.764
     },
     {
       "headline": "Newsweek files class-action suit against OpenAI over scraping of its journalism",
@@ -177,13 +183,139 @@
       "confidence": 0.864
     },
     {
-      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:22:33",
+      "headline": "Why Do Feds Care About AI Researchers\u2019 Sex Lives?",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "published": "2026-12-17T21:19:42Z",
+      "sentiment_score": -0.01,
+      "sentiment_label": "Neutral",
+      "confidence": 0.92
+    },
+    {
+      "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "published": "2026-12-17T21:15:30Z",
+      "sentiment_score": -0.03,
+      "sentiment_label": "Neutral",
+      "confidence": 0.881
+    },
+    {
+      "headline": "Cyberattacks disrupt unemployment claims and payments. Here\u2019s where workers face delays",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "published": "2026-12-17T21:14:42Z",
+      "sentiment_score": -0.926,
+      "sentiment_label": "Negative",
+      "confidence": 0.936
+    },
+    {
+      "headline": "Micron beats on earnings as revenue more than quadruples",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published": "2026-12-17T21:10:49Z",
+      "sentiment_score": 0.591,
+      "sentiment_label": "Positive",
+      "confidence": 0.782
+    },
+    {
+      "headline": "Mercor acknowledges customers paused projects after security incident | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published": "2026-12-17T20:58:38Z",
       "sentiment_score": -0.941,
       "sentiment_label": "Negative",
-      "confidence": 0.95
+      "confidence": 0.953
+    },
+    {
+      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "published": "2026-12-17T19:29:17Z",
+      "sentiment_score": -0.891,
+      "sentiment_label": "Negative",
+      "confidence": 0.901
+    },
+    {
+      "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08Z",
+      "sentiment_score": 0.048,
+      "sentiment_label": "Neutral",
+      "confidence": 0.916
+    },
+    {
+      "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China\u2019s",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "published": "2026-12-17T18:42:51Z",
+      "sentiment_score": 0.528,
+      "sentiment_label": "Positive",
+      "confidence": 0.545
+    },
+    {
+      "headline": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
+      "published": "2026-12-17T18:36:14Z",
+      "sentiment_score": -0.822,
+      "sentiment_label": "Negative",
+      "confidence": 0.865
+    },
+    {
+      "headline": "Mistral takes aim at China\u2019s open AI dominance with two new models | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17T18:29:37Z",
+      "sentiment_score": 0.582,
+      "sentiment_label": "Positive",
+      "confidence": 0.594
+    },
+    {
+      "headline": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "published": "2026-12-17T18:16:09Z",
+      "sentiment_score": 0.037,
+      "sentiment_label": "Neutral",
+      "confidence": 0.925
+    },
+    {
+      "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "published": "2026-12-17T18:01:52Z",
+      "sentiment_score": 0.156,
+      "sentiment_label": "Neutral",
+      "confidence": 0.823
+    },
+    {
+      "headline": "Meta's Muse wants to be the voice of your app | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published": "2026-12-17T18:00:31Z",
+      "sentiment_score": 0.064,
+      "sentiment_label": "Neutral",
+      "confidence": 0.916
+    },
+    {
+      "headline": "Claude will now let you trigger tasks and write emails by voice | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "published": "2026-12-17T18:00:08Z",
+      "sentiment_score": 0.031,
+      "sentiment_label": "Neutral",
+      "confidence": 0.941
+    },
+    {
+      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "published": "2026-12-17T17:15:05Z",
+      "sentiment_score": 0.063,
+      "sentiment_label": "Neutral",
+      "confidence": 0.906
     },
     {
       "headline": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation | TechCrunch",
@@ -195,33 +327,6 @@
       "confidence": 0.949
     },
     {
-      "headline": "How to protect your money and data from AI threats \u2014 and prepare for outages",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "published": "2026-12-17T16:26:22Z",
-      "sentiment_score": 0.077,
-      "sentiment_label": "Neutral",
-      "confidence": 0.867
-    },
-    {
-      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
-      "published": "2026-12-17T16:08:00",
-      "sentiment_score": 0.532,
-      "sentiment_label": "Positive",
-      "confidence": 0.547
-    },
-    {
-      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "published": "2026-12-17T15:40:36Z",
-      "sentiment_score": -0.805,
-      "sentiment_label": "Negative",
-      "confidence": 0.819
-    },
-    {
       "headline": "Frontier labs aren't opening up AI chatbots for user safety testing | TechCrunch",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
@@ -229,24 +334,6 @@
       "sentiment_score": -0.204,
       "sentiment_label": "Neutral",
       "confidence": 0.723
-    },
-    {
-      "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "published": "2026-12-17T15:08:21Z",
-      "sentiment_score": 0.087,
-      "sentiment_label": "Neutral",
-      "confidence": 0.877
-    },
-    {
-      "headline": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-      "published": "2026-12-17T15:02:31Z",
-      "sentiment_score": -0.579,
-      "sentiment_label": "Negative",
-      "confidence": 0.652
     },
     {
       "headline": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
@@ -258,24 +345,6 @@
       "confidence": 0.843
     },
     {
-      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "published": "2026-12-17T14:32:08Z",
-      "sentiment_score": -0.509,
-      "sentiment_label": "Negative",
-      "confidence": 0.737
-    },
-    {
-      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "published": "2026-12-17T14:30:01Z",
-      "sentiment_score": 0.113,
-      "sentiment_label": "Neutral",
-      "confidence": 0.857
-    },
-    {
       "headline": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -285,6 +354,15 @@
       "confidence": 0.935
     },
     {
+      "headline": "OpenAI Holds Onto The Secrets You Tell ChatGPT",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
+      "published": "2026-12-17T12:02:01",
+      "sentiment_score": 0.02,
+      "sentiment_label": "Neutral",
+      "confidence": 0.921
+    },
+    {
       "headline": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
       "source": "Wired",
       "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
@@ -292,24 +370,6 @@
       "sentiment_score": -0.537,
       "sentiment_label": "Negative",
       "confidence": 0.556
-    },
-    {
-      "headline": "The tech that can see through walls - using just a wi-fi router",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZBNDE2eXFQa3dvcjNNS3lmVnBDMEtERG1BMUVuTWhOUG9aaFF1RjJaWE1QMEhTSEJoV1ltSW5kaF9vQjduTUU1R0xRa1p1Ti1TUlVya21MLW9ST0dteGM3NFVTcW9adUdMdEdjcjVCNzR2NU9wa01wMUhHUWltQURjOFp5U19jeEtpT2gyYV9mbFJa?oc=5",
-      "published": "2026-12-17T10:00:00",
-      "sentiment_score": 0.014,
-      "sentiment_label": "Neutral",
-      "confidence": 0.943
-    },
-    {
-      "headline": "OpenAI Holds Onto The Secrets You Tell ChatGPT",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
-      "published": "2026-12-17T08:00:00",
-      "sentiment_score": 0.02,
-      "sentiment_label": "Neutral",
-      "confidence": 0.921
     },
     {
       "headline": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
@@ -339,15 +399,6 @@
       "confidence": 0.575
     },
     {
-      "headline": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "published": "2026-12-16T22:02:01Z",
-      "sentiment_score": 0.625,
-      "sentiment_label": "Positive",
-      "confidence": 0.635
-    },
-    {
       "headline": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
@@ -357,15 +408,6 @@
       "confidence": 0.748
     },
     {
-      "headline": "Photoshop and Lightroom will let you disable generative AI",
-      "source": "The Verge",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5",
-      "published": "2026-12-16T15:45:27",
-      "sentiment_score": 0.013,
-      "sentiment_label": "Neutral",
-      "confidence": 0.942
-    },
-    {
       "headline": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
       "source": "AP News",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
@@ -373,6 +415,15 @@
       "sentiment_score": -0.054,
       "sentiment_label": "Neutral",
       "confidence": 0.872
+    },
+    {
+      "headline": "How Hackers Are Stealing Your Deepest Secrets",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
+      "published": "2026-12-16T10:02:31",
+      "sentiment_score": -0.15,
+      "sentiment_label": "Neutral",
+      "confidence": 0.803
     },
     {
       "headline": "Tech Life",
@@ -388,9 +439,9 @@
       "source": "The Verge",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRER5R2pFLVBjUXdlOGpGYURoNXREVnVjZzhtMG1lYllUcDI0QmQwRmNCYWJEUTcwSV9Tc3p4M3B3ZDZJd3Jfc1NNR2tmRXJKcW5PXzlFOVIyeWZ2RGwyclF5M0h2cFdTOU5CTVVwU2pxcGlEQVJqQTd6VmJjTjV6cThoVGYyVGRiMFZHVTFRV3hjQk9xeF9nOTBzaw?oc=5",
       "published": "2026-12-14T19:00:00",
-      "sentiment_score": 0.196,
+      "sentiment_score": 0.15,
       "sentiment_label": "Neutral",
-      "confidence": 0.783
+      "confidence": 0.83
     },
     {
       "headline": "Tech Now",
