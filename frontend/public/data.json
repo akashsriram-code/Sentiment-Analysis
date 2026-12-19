@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T11:15:55.987424",
-  "total_articles": 22,
-  "overall_sentiment": -0.209,
+  "last_updated": "2026-12-19T16:17:05.699356",
+  "total_articles": 35,
+  "overall_sentiment": -0.2,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -24,39 +24,39 @@
     },
     {
       "date": "2026-12-16",
-      "avg_sentiment": 0.532,
+      "avg_sentiment": 0.004,
       "article_count": 1,
-      "positive_count": 1,
+      "positive_count": 0,
       "negative_count": 0,
-      "neutral_count": 0,
-      "moving_avg": -0.034
+      "neutral_count": 1,
+      "moving_avg": -0.21
     },
     {
       "date": "2026-12-17",
-      "avg_sentiment": -0.625,
-      "article_count": 5,
+      "avg_sentiment": -0.517,
+      "article_count": 6,
       "positive_count": 0,
       "negative_count": 4,
-      "neutral_count": 1,
-      "moving_avg": -0.182
+      "neutral_count": 2,
+      "moving_avg": -0.286
     },
     {
       "date": "2026-12-18",
-      "avg_sentiment": -0.109,
-      "article_count": 12,
-      "positive_count": 5,
-      "negative_count": 3,
-      "neutral_count": 4,
-      "moving_avg": -0.167
+      "avg_sentiment": -0.099,
+      "article_count": 22,
+      "positive_count": 9,
+      "negative_count": 8,
+      "neutral_count": 5,
+      "moving_avg": -0.249
     },
     {
       "date": "2026-12-19",
-      "avg_sentiment": -0.032,
-      "article_count": 2,
+      "avg_sentiment": -0.274,
+      "article_count": 4,
       "positive_count": 0,
-      "negative_count": 1,
+      "negative_count": 3,
       "neutral_count": 1,
-      "moving_avg": -0.144
+      "moving_avg": -0.253
     }
   ],
   "source_stats": [
@@ -67,9 +67,21 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "Wired",
-      "avg_sentiment": 0.133,
-      "article_count": 3,
+      "source": "CNBC",
+      "avg_sentiment": -0.056,
+      "article_count": 7,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "Bloomberg",
+      "avg_sentiment": -0.17,
+      "article_count": 4,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "The Verge",
+      "avg_sentiment": 0.066,
+      "article_count": 4,
       "sentiment_label": "Positive"
     },
     {
@@ -79,13 +91,43 @@
       "sentiment_label": "Neutral"
     },
     {
-      "source": "The New York Times",
-      "avg_sentiment": 0.269,
+      "source": "The Guardian",
+      "avg_sentiment": -0.776,
+      "article_count": 2,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "TechCrunch",
+      "avg_sentiment": 0.018,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
+    },
+    {
+      "source": "Wired",
+      "avg_sentiment": 0.068,
       "article_count": 2,
       "sentiment_label": "Positive"
     }
   ],
   "articles": [
+    {
+      "headline": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
+      "published": "2026-12-19T14:00:00",
+      "sentiment_score": -0.679,
+      "sentiment_label": "Negative",
+      "confidence": 0.702
+    },
+    {
+      "headline": "China\u2019s Wang Warns Against Unchecked AI Development, Competition",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
+      "published": "2026-12-19T11:03:54",
+      "sentiment_score": -0.351,
+      "sentiment_label": "Neutral",
+      "confidence": 0.572
+    },
     {
       "headline": "FAA officials push for AI to take some air traffic control duties, NYT reports",
       "source": "Reuters",
@@ -105,10 +147,28 @@
       "confidence": 0.916
     },
     {
+      "headline": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+      "published": "2026-12-18T23:04:08",
+      "sentiment_score": 0.03,
+      "sentiment_label": "Neutral",
+      "confidence": 0.939
+    },
+    {
+      "headline": "I\u2019m resigning from Google DeepMind. We must slow AI development \u2013 now | Neel Nanda",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+      "published": "2026-12-18T22:22:00",
+      "sentiment_score": -0.663,
+      "sentiment_label": "Negative",
+      "confidence": 0.679
+    },
+    {
       "headline": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
-      "published": "2026-12-18T20:05:11",
+      "published": "2026-12-18T20:04:00",
       "sentiment_score": 0.006,
       "sentiment_label": "Neutral",
       "confidence": 0.902
@@ -132,6 +192,24 @@
       "confidence": 0.854
     },
     {
+      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "published": "2026-12-18T16:02:11Z",
+      "sentiment_score": 0.831,
+      "sentiment_label": "Positive",
+      "confidence": 0.848
+    },
+    {
+      "headline": "OpenAI adds live video chat to ChatGPT | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00Z",
+      "sentiment_score": 0.015,
+      "sentiment_label": "Neutral",
+      "confidence": 0.94
+    },
+    {
       "headline": "OpenAI adds live video chat to ChatGPT",
       "source": "TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5",
@@ -150,6 +228,78 @@
       "confidence": 0.951
     },
     {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "published": "2026-12-18T14:32:22Z",
+      "sentiment_score": -0.316,
+      "sentiment_label": "Negative",
+      "confidence": 0.565
+    },
+    {
+      "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "published": "2026-12-18T14:21:08Z",
+      "sentiment_score": -0.912,
+      "sentiment_label": "Negative",
+      "confidence": 0.934
+    },
+    {
+      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "published": "2026-12-18T14:16:19Z",
+      "sentiment_score": -0.25,
+      "sentiment_label": "Neutral",
+      "confidence": 0.61
+    },
+    {
+      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "published": "2026-12-18T13:25:41Z",
+      "sentiment_score": 0.895,
+      "sentiment_label": "Positive",
+      "confidence": 0.919
+    },
+    {
+      "headline": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "published": "2026-12-18T13:21:41Z",
+      "sentiment_score": -0.87,
+      "sentiment_label": "Negative",
+      "confidence": 0.884
+    },
+    {
+      "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T13:00:03Z",
+      "sentiment_score": 0.081,
+      "sentiment_label": "Neutral",
+      "confidence": 0.895
+    },
+    {
+      "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "published": "2026-12-18T12:46:21Z",
+      "sentiment_score": 0.228,
+      "sentiment_label": "Neutral",
+      "confidence": 0.745
+    },
+    {
+      "headline": "India plans drone manufacturing hub to reduce China reliance",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance",
+      "published": "2026-12-18T12:41:12Z",
+      "sentiment_score": 0.331,
+      "sentiment_label": "Positive",
+      "confidence": 0.572
+    },
+    {
       "headline": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "source": "Wired",
       "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
@@ -157,15 +307,6 @@
       "sentiment_score": 0.122,
       "sentiment_label": "Neutral",
       "confidence": 0.852
-    },
-    {
-      "headline": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-      "published": "2026-12-18T11:00:00Z",
-      "sentiment_score": 0.264,
-      "sentiment_label": "Neutral",
-      "confidence": 0.715
     },
     {
       "headline": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
@@ -184,15 +325,6 @@
       "sentiment_score": 0.733,
       "sentiment_label": "Positive",
       "confidence": 0.742
-    },
-    {
-      "headline": "Samia Halaby Was Making Computer Art Long Before Generative AI",
-      "source": "WIRED Middle East",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVJpX28xNDBhUXlfUnFYME9GWTZqcWM3aVRPd0FLeGJlZ1hONXlnbm8wWVVRejFoRGt2ZjN6UnhPdEhCRFh5VzdqMWI1Rm1zZkRvZWR2dGdyV1NrdlQ3WjdGakhwejFrYzg3NkJZX1R3YXNLdjl6X19zbjFobVJKaFplTzhETkxMdkZfVjdGMTg1SUE?oc=5",
-      "published": "2026-12-18T06:55:35",
-      "sentiment_score": -0.001,
-      "sentiment_label": "Neutral",
-      "confidence": 0.929
     },
     {
       "headline": "Newsweek files class-action suit against OpenAI over scraping of its journalism",
@@ -231,6 +363,15 @@
       "confidence": 0.935
     },
     {
+      "headline": "OpenAI Holds Onto The Secrets You Tell ChatGPT",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
+      "published": "2026-12-17T12:02:01",
+      "sentiment_score": 0.02,
+      "sentiment_label": "Neutral",
+      "confidence": 0.921
+    },
+    {
       "headline": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
@@ -258,13 +399,13 @@
       "confidence": 0.575
     },
     {
-      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
-      "published": "2026-12-16T17:16:36",
-      "sentiment_score": 0.532,
-      "sentiment_label": "Positive",
-      "confidence": 0.547
+      "headline": "Photoshop and Lightroom will let you disable generative AI",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5",
+      "published": "2026-12-16T15:45:27",
+      "sentiment_score": 0.004,
+      "sentiment_label": "Neutral",
+      "confidence": 0.94
     },
     {
       "headline": "Tech Life",
