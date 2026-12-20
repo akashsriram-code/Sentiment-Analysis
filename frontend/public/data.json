@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T16:32:56.539481",
-  "total_articles": 32,
-  "overall_sentiment": -0.251,
+  "last_updated": "2026-12-20T20:56:52.973795",
+  "total_articles": 35,
+  "overall_sentiment": -0.255,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -51,21 +51,21 @@
     },
     {
       "date": "2026-12-19",
-      "avg_sentiment": -0.082,
+      "avg_sentiment": -0.133,
       "article_count": 6,
-      "positive_count": 2,
-      "negative_count": 2,
+      "positive_count": 1,
+      "negative_count": 3,
       "neutral_count": 2,
-      "moving_avg": -0.315
+      "moving_avg": -0.323
     },
     {
       "date": "2026-12-20",
-      "avg_sentiment": -0.377,
-      "article_count": 5,
-      "positive_count": 0,
-      "negative_count": 4,
+      "avg_sentiment": -0.311,
+      "article_count": 8,
+      "positive_count": 1,
+      "negative_count": 6,
       "neutral_count": 1,
-      "moving_avg": -0.324
+      "moving_avg": -0.322
     }
   ],
   "source_stats": [
@@ -77,27 +77,33 @@
     },
     {
       "source": "The Verge",
-      "avg_sentiment": 0.067,
-      "article_count": 5,
+      "avg_sentiment": 0.073,
+      "article_count": 6,
       "sentiment_label": "Positive"
     },
     {
       "source": "CNBC",
-      "avg_sentiment": -0.183,
+      "avg_sentiment": -0.303,
       "article_count": 4,
       "sentiment_label": "Negative"
     },
     {
       "source": "The Washington Post",
-      "avg_sentiment": -0.694,
-      "article_count": 2,
+      "avg_sentiment": -0.573,
+      "article_count": 3,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
-      "avg_sentiment": 0.015,
+      "avg_sentiment": -0.056,
+      "article_count": 3,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "Bloomberg",
+      "avg_sentiment": 0.124,
       "article_count": 2,
-      "sentiment_label": "Neutral"
+      "sentiment_label": "Positive"
     }
   ],
   "articles": [
@@ -105,10 +111,37 @@
       "headline": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
       "source": "The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
-      "published": "2026-12-20T15:32:54",
+      "published": "2026-12-20T19:00:00",
       "sentiment_score": -0.53,
       "sentiment_label": "Negative",
       "confidence": 0.557
+    },
+    {
+      "headline": "The trillion-dollar gamble on America\u2019s economic future is looking more uncertain",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
+      "published": "2026-12-20T18:00:00",
+      "sentiment_score": -0.332,
+      "sentiment_label": "Neutral",
+      "confidence": 0.598
+    },
+    {
+      "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "published": "2026-12-20T17:39:54",
+      "sentiment_score": -0.376,
+      "sentiment_label": "Neutral",
+      "confidence": 0.514
+    },
+    {
+      "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
+      "published": "2026-12-20T11:59:15",
+      "sentiment_score": 0.102,
+      "sentiment_label": "Neutral",
+      "confidence": 0.862
     },
     {
       "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
@@ -156,6 +189,15 @@
       "confidence": 0.642
     },
     {
+      "headline": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57Z",
+      "sentiment_score": -0.199,
+      "sentiment_label": "Neutral",
+      "confidence": 0.756
+    },
+    {
       "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
       "source": "CNBC",
       "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
@@ -172,15 +214,6 @@
       "sentiment_score": -0.131,
       "sentiment_label": "Neutral",
       "confidence": 0.812
-    },
-    {
-      "headline": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "published": "2026-12-19T09:46:52Z",
-      "sentiment_score": 0.104,
-      "sentiment_label": "Neutral",
-      "confidence": 0.853
     },
     {
       "headline": "The year AI got better, and the backlash got worse",
@@ -337,7 +370,7 @@
     },
     {
       "headline": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
       "published": "2026-12-16T19:33:31",
       "sentiment_score": 0.228,
