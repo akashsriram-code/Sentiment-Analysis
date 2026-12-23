@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-22T22:39:54.329311",
-  "total_articles": 47,
-  "overall_sentiment": -0.23,
+  "last_updated": "2026-12-23T04:02:59.196826",
+  "total_articles": 44,
+  "overall_sentiment": -0.212,
   "overall_label": "Negative",
   "daily_stats": [
     {
       "date": "2026-12-14",
-      "avg_sentiment": -0.401,
-      "article_count": 2,
+      "avg_sentiment": 0.15,
+      "article_count": 1,
       "positive_count": 1,
-      "negative_count": 1,
+      "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": -0.401
+      "moving_avg": 0.15
     },
     {
       "date": "2026-12-16",
@@ -20,7 +20,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": -0.196
+      "moving_avg": 0.079
     },
     {
       "date": "2026-12-17",
@@ -29,7 +29,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": -0.132
+      "moving_avg": 0.052
     },
     {
       "date": "2026-12-18",
@@ -38,7 +38,7 @@
       "positive_count": 2,
       "negative_count": 1,
       "neutral_count": 2,
-      "moving_avg": -0.101
+      "moving_avg": 0.037
     },
     {
       "date": "2026-12-19",
@@ -47,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": -0.083
+      "moving_avg": 0.027
     },
     {
       "date": "2026-12-20",
@@ -56,43 +56,52 @@
       "positive_count": 0,
       "negative_count": 3,
       "neutral_count": 1,
-      "moving_avg": -0.125
+      "moving_avg": -0.034
     },
     {
       "date": "2026-12-21",
-      "avg_sentiment": -0.259,
-      "article_count": 21,
-      "positive_count": 6,
-      "negative_count": 15,
-      "neutral_count": 0,
-      "moving_avg": -0.144
+      "avg_sentiment": -0.205,
+      "article_count": 18,
+      "positive_count": 4,
+      "negative_count": 12,
+      "neutral_count": 2,
+      "moving_avg": -0.058
     },
     {
       "date": "2026-12-22",
-      "avg_sentiment": -0.264,
+      "avg_sentiment": -0.367,
       "article_count": 12,
-      "positive_count": 1,
+      "positive_count": 0,
       "negative_count": 7,
-      "neutral_count": 4,
-      "moving_avg": -0.125
+      "neutral_count": 5,
+      "moving_avg": -0.132
+    },
+    {
+      "date": "2026-12-23",
+      "avg_sentiment": 0.004,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": -0.132
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.391,
+      "avg_sentiment": -0.392,
       "article_count": 11,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
-      "avg_sentiment": -0.131,
-      "article_count": 7,
-      "sentiment_label": "Negative"
+      "avg_sentiment": -0.029,
+      "article_count": 5,
+      "sentiment_label": "Neutral"
     },
     {
-      "source": "CNN",
-      "avg_sentiment": -0.259,
+      "source": "The New York Times",
+      "avg_sentiment": -0.248,
       "article_count": 4,
       "sentiment_label": "Negative"
     },
@@ -103,16 +112,28 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "CNBC",
-      "avg_sentiment": -0.509,
-      "article_count": 4,
+      "source": "The Guardian",
+      "avg_sentiment": -0.05,
+      "article_count": 3,
+      "sentiment_label": "Neutral"
+    },
+    {
+      "source": "CNN",
+      "avg_sentiment": -0.141,
+      "article_count": 3,
       "sentiment_label": "Negative"
     },
     {
-      "source": "The Guardian",
-      "avg_sentiment": -0.054,
+      "source": "CNBC",
+      "avg_sentiment": -0.321,
       "article_count": 3,
       "sentiment_label": "Negative"
+    },
+    {
+      "source": "The Verge",
+      "avg_sentiment": 0.059,
+      "article_count": 3,
+      "sentiment_label": "Positive"
     },
     {
       "source": "WSJ",
@@ -121,31 +142,40 @@
       "sentiment_label": "Positive"
     },
     {
-      "source": "The New York Times",
-      "avg_sentiment": -0.332,
-      "article_count": 3,
-      "sentiment_label": "Negative"
-    },
-    {
       "source": "Bloomberg.com",
-      "avg_sentiment": -0.195,
+      "avg_sentiment": -0.653,
       "article_count": 2,
       "sentiment_label": "Negative"
-    },
-    {
-      "source": "Wired",
-      "avg_sentiment": 0.034,
-      "article_count": 2,
-      "sentiment_label": "Neutral"
-    },
-    {
-      "source": "The Verge",
-      "avg_sentiment": 0.09,
-      "article_count": 2,
-      "sentiment_label": "Positive"
     }
   ],
   "articles": [
+    {
+      "headline": "Who Decides What A.I. Music Is?",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
+      "published": "2026-12-23T01:14:44",
+      "sentiment_score": 0.004,
+      "sentiment_label": "Neutral",
+      "confidence": 0.947
+    },
+    {
+      "headline": "\u2018We were careful about his safety, but ChatGPT came from nowhere\u2019: why I am determined to talk about my son\u2019s death",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+      "published": "2026-12-22T23:44:00",
+      "sentiment_score": -0.033,
+      "sentiment_label": "Neutral",
+      "confidence": 0.886
+    },
+    {
+      "headline": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRYZHdLLWFJRVBjSU9weUlMaDlDQnhaVmtIak12Mzc5STk5R3JXSTludkE5akxZeGI4NWJVNjNVaEd4bUI4VncyQUxhMC1Ca0NWVlZleXhpTFhuTjh3RWJOQkplcWo1Tk8ybWZsMnVFMm5TMkxKN0NZWV9LUXNqaS0zREJQc3ZIdDJldHMxTQ?oc=5",
+      "published": "2026-12-22T22:50:00",
+      "sentiment_score": -0.008,
+      "sentiment_label": "Neutral",
+      "confidence": 0.909
+    },
     {
       "headline": "Tech Life",
       "source": "BBC News",
@@ -156,22 +186,13 @@
       "confidence": 0.93
     },
     {
-      "headline": "\u2018We were careful about his safety, but ChatGPT came from nowhere\u2019: why I am determined to talk about my son\u2019s death",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
-      "published": "2026-12-22T20:26:00",
-      "sentiment_score": -0.033,
-      "sentiment_label": "Neutral",
-      "confidence": 0.886
-    },
-    {
-      "headline": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+      "headline": "China\u2019s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
       "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnNGUW14b2c5RmZ2MG0tWUhiQnZmOXpjdXpBdEJnUDFuQi1NSTVUX0VMRGpZUExGTldKWV83ZVRVc01XQ0FDTnZHN0RJd3B0VlMxWFRDT3p3TnB4OWdhVzhNaTNNa20yUjFmRjBLdDFPWHAtU1RvLVZNMDZRMGkzSDVjd1RfbHQ3dXlXWEU2WDI1dzItVHFGODJCZmpINWdqOVp1VEJFcXExaVBFajljQi1rU3RGUQ?oc=5",
-      "published": "2026-12-22T19:56:08",
-      "sentiment_score": 0.264,
-      "sentiment_label": "Neutral",
-      "confidence": 0.68
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
+      "published": "2026-12-22T22:00:00",
+      "sentiment_score": -0.654,
+      "sentiment_label": "Negative",
+      "confidence": 0.679
     },
     {
       "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -192,31 +213,13 @@
       "confidence": 0.825
     },
     {
-      "headline": "AI changed work in 2026 \u2013 just not how most predicted",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05bWZ1UUluU1hTbjU4VFRNRDBTclREVUVaeTVHMWR6MTBJaF9lbklRdlFiWVJaeEtLMGdXUjRUUnpRSmo5aDNFWDBVZ3h1ejNzTGplMTVSaklGWk1fNkFpQVdTTDNhSHZKV0t0bDBWUS1NOUw1djN6dWM4TQ?oc=5",
-      "published": "2026-12-22T15:40:00",
-      "sentiment_score": -0.02,
-      "sentiment_label": "Neutral",
-      "confidence": 0.898
-    },
-    {
-      "headline": "AI is altering human-made designs \u2014 and it\u2019s making people mad",
+      "headline": "Humans designed their work with a personal touch. Then AI stepped in | CNN Business",
       "source": "CNN",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
       "published": "2026-12-22T15:00:21",
-      "sentiment_score": -0.515,
-      "sentiment_label": "Negative",
-      "confidence": 0.534
-    },
-    {
-      "headline": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
-      "published": "2026-12-22T14:57:17",
-      "sentiment_score": -0.081,
+      "sentiment_score": 0.027,
       "sentiment_label": "Neutral",
-      "confidence": 0.848
+      "confidence": 0.929
     },
     {
       "headline": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
@@ -246,12 +249,30 @@
       "confidence": 0.766
     },
     {
-      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
-      "published": "2026-12-22T04:41:32",
-      "sentiment_score": -0.009,
+      "headline": "Opinion | Cartoon by Robert Thompson",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2o3eU16aHV0TGN0YXlkYXVySFJFM0FjOUFpV2RPaDdMdW5mZ0RROXdjcGNLaUI2SDJpQ1h1azRpeTF1NEI1U0RYM0owTFdhMlhib0VPU3VaejlSLXRtNkhsN3RmWEVwXzZnaHhpbkptUW5leXh6TEhET2Nkdl9tNlVVNC1WS2lOcVFTT0Z5bEgtbllEX2lpWlJWcllpeDFlaTNLdXdXYmI2bzFIRW90T2Rn?oc=5",
+      "published": "2026-12-22T07:28:31",
+      "sentiment_score": -0.028,
       "sentiment_label": "Neutral",
+      "confidence": 0.929
+    },
+    {
+      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "published": "2026-12-22T02:48:32Z",
+      "sentiment_score": -0.944,
+      "sentiment_label": "Negative",
+      "confidence": 0.954
+    },
+    {
+      "headline": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "published": "2026-12-21T23:25:01Z",
+      "sentiment_score": 0.904,
+      "sentiment_label": "Positive",
       "confidence": 0.931
     },
     {
@@ -282,15 +303,6 @@
       "confidence": 0.894
     },
     {
-      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "published": "2026-12-21T21:52:38Z",
-      "sentiment_score": -0.141,
-      "sentiment_label": "Negative",
-      "confidence": 0.454
-    },
-    {
       "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros | TechCrunch",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -300,67 +312,31 @@
       "confidence": 0.477
     },
     {
-      "headline": "House approves bill to crack down on chip smuggling amid Nvidia probe | CNN Politics",
-      "source": "CNN",
-      "link": "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed",
-      "published": "2026-12-21T21:36:41Z",
-      "sentiment_score": -0.069,
-      "sentiment_label": "Negative",
-      "confidence": 0.46
-    },
-    {
       "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-      "published": "2026-12-21T20:46:23Z",
-      "sentiment_score": -0.927,
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T20:46:23",
+      "sentiment_score": -0.933,
       "sentiment_label": "Negative",
-      "confidence": 0.938
+      "confidence": 0.943
     },
     {
-      "headline": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "published": "2026-12-21T19:31:01Z",
-      "sentiment_score": 0.553,
-      "sentiment_label": "Positive",
-      "confidence": 0.645
-    },
-    {
-      "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "published": "2026-12-21T19:15:23Z",
-      "sentiment_score": -0.716,
-      "sentiment_label": "Negative",
-      "confidence": 0.811
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
+      "published": "2026-12-21T19:00:00",
+      "sentiment_score": -0.003,
+      "sentiment_label": "Neutral",
+      "confidence": 0.892
     },
     {
       "headline": "\u2018An Insane Gamble\u2019: Google Researcher Quits, Citing Danger of A.I. Race",
       "source": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2hSUF9Tdm0zeWdzNjVieWdqVC1ScF9KQUYwUVBwMmoycEZzU1hkSnZUREc0U3lxYkV4Qkw1Yk9uUXFNaXhvSTZ0X2xNNXFJSl80ZWppeEFnUE1fdXl6Y1pKbUd5RFhxdDR1SXZKSGczMEZLeVJXX2RFSFYxcVZhZ09HYnpoanRISGtMZDlnZkhJZFhMenFKLTY2TlpPUXNK?oc=5",
-      "published": "2026-12-21T19:12:02",
+      "published": "2026-12-21T17:22:28",
       "sentiment_score": -0.877,
       "sentiment_label": "Negative",
       "confidence": 0.889
-    },
-    {
-      "headline": "Another AI employee leaves Google over frontier pacing concerns | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "published": "2026-12-21T18:15:29Z",
-      "sentiment_score": -0.938,
-      "sentiment_label": "Negative",
-      "confidence": 0.946
-    },
-    {
-      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "published": "2026-12-21T18:05:35Z",
-      "sentiment_score": 0.164,
-      "sentiment_label": "Neutral",
-      "confidence": 0.813
     },
     {
       "headline": "Earendil releases Pi Roam, an open-source agentic operating system | TechCrunch",
@@ -372,15 +348,6 @@
       "confidence": 0.629
     },
     {
-      "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
-      "published": "2026-12-21T16:06:33",
-      "sentiment_score": -0.094,
-      "sentiment_label": "Neutral",
-      "confidence": 0.853
-    },
-    {
       "headline": "China vows measures against US laws to restrict AI chip exports",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -388,6 +355,15 @@
       "sentiment_score": -0.854,
       "sentiment_label": "Negative",
       "confidence": 0.876
+    },
+    {
+      "headline": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
+      "published": "2026-12-21T15:13:00",
+      "sentiment_score": -0.081,
+      "sentiment_label": "Neutral",
+      "confidence": 0.848
     },
     {
       "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -408,13 +384,22 @@
       "confidence": 0.887
     },
     {
-      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "published": "2026-12-21T10:45:00Z",
-      "sentiment_score": 0.208,
+      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+      "published": "2026-12-21T13:54:00",
+      "sentiment_score": -0.009,
       "sentiment_label": "Neutral",
-      "confidence": 0.769
+      "confidence": 0.931
+    },
+    {
+      "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
+      "published": "2026-12-21T13:50:25",
+      "sentiment_score": -0.094,
+      "sentiment_label": "Neutral",
+      "confidence": 0.853
     },
     {
       "headline": "OpenAI shuts down experimental model after agents wrote poetry, created a \u2018daughter\u2019 and held virtual wedding",
@@ -559,15 +544,6 @@
       "sentiment_score": 0.15,
       "sentiment_label": "Neutral",
       "confidence": 0.83
-    },
-    {
-      "headline": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQTBLSjd1V2Nkblpsb0h3dDMwRWJfMUI1XzhtejZIN3VzOFJuZjB1TUg2RXhaVVVyMFJqWFNUOE5GLTE0Q0FCRy1TV0N6Vy1MNkJwRDRWMFJkOUp1Zm9UVW9JQi02eFhtX0JIYnJUYndPalI0VTZlNnpGWEhyc3ZLMWR1bzNfSzBDLWpF0gGQAUFVX3lxTE1kUlgyejd6NS1tc2s3eVQzU014NkxUQlRkU1k5dk1tVndWcDlfVFFzVUIyN2l3c0o3TkVzWVd6OUZlTklRaFhEamZ3el93MHFrVWw0S2dnVkk5UlFyLTZNWmhTbG1obGYzZUE3U0NmS1AtYkp5X1BsTXNsdHZsbG84ZE1HVnN4eFhRaFJteFJVMg?oc=5",
-      "published": "2026-12-14T13:14:07",
-      "sentiment_score": -0.952,
-      "sentiment_label": "Negative",
-      "confidence": 0.961
     }
   ]
 }
