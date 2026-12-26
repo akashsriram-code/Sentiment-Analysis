@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T22:19:56.001928",
-  "total_articles": 35,
-  "overall_sentiment": -0.273,
+  "last_updated": "2026-12-26T03:52:15.650094",
+  "total_articles": 38,
+  "overall_sentiment": -0.319,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -33,21 +33,12 @@
     },
     {
       "date": "2026-12-18",
-      "avg_sentiment": 0.022,
-      "article_count": 1,
+      "avg_sentiment": 0.026,
+      "article_count": 2,
       "positive_count": 0,
       "negative_count": 0,
-      "neutral_count": 1,
+      "neutral_count": 2,
       "moving_avg": 0.046
-    },
-    {
-      "date": "2026-12-20",
-      "avg_sentiment": -0.098,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 1,
-      "neutral_count": 0,
-      "moving_avg": 0.017
     },
     {
       "date": "2026-12-21",
@@ -56,84 +47,108 @@
       "positive_count": 0,
       "negative_count": 3,
       "neutral_count": 0,
-      "moving_avg": -0.113
+      "moving_avg": -0.115
     },
     {
       "date": "2026-12-22",
-      "avg_sentiment": -0.436,
-      "article_count": 6,
+      "avg_sentiment": -0.517,
+      "article_count": 5,
       "positive_count": 0,
       "negative_count": 4,
-      "neutral_count": 2,
-      "moving_avg": -0.159
+      "neutral_count": 1,
+      "moving_avg": -0.182
     },
     {
       "date": "2026-12-23",
-      "avg_sentiment": -0.272,
-      "article_count": 3,
+      "avg_sentiment": -0.336,
+      "article_count": 4,
       "positive_count": 1,
-      "negative_count": 1,
+      "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.199
+      "moving_avg": -0.204
     },
     {
       "date": "2026-12-24",
-      "avg_sentiment": -0.21,
+      "avg_sentiment": -0.234,
       "article_count": 12,
-      "positive_count": 3,
+      "positive_count": 2,
       "negative_count": 6,
-      "neutral_count": 3,
-      "moving_avg": -0.251
+      "neutral_count": 4,
+      "moving_avg": -0.239
     },
     {
       "date": "2026-12-25",
-      "avg_sentiment": -0.28,
-      "article_count": 5,
+      "avg_sentiment": -0.339,
+      "article_count": 7,
       "positive_count": 1,
-      "negative_count": 2,
+      "negative_count": 4,
       "neutral_count": 2,
-      "moving_avg": -0.291
+      "moving_avg": -0.309
+    },
+    {
+      "date": "2026-12-26",
+      "avg_sentiment": -0.939,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "moving_avg": -0.443
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.703,
+      "avg_sentiment": -0.78,
       "article_count": 11,
       "sentiment_label": "Negative"
     },
     {
       "source": "CNBC",
-      "avg_sentiment": 0.125,
-      "article_count": 6,
-      "sentiment_label": "Positive"
-    },
-    {
-      "source": "The Guardian",
-      "avg_sentiment": -0.168,
-      "article_count": 4,
+      "avg_sentiment": -0.147,
+      "article_count": 7,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
-      "avg_sentiment": -0.066,
-      "article_count": 4,
+      "avg_sentiment": -0.094,
+      "article_count": 5,
       "sentiment_label": "Negative"
     },
     {
       "source": "Reuters",
-      "avg_sentiment": -0.026,
-      "article_count": 2,
-      "sentiment_label": "Neutral"
+      "avg_sentiment": -0.193,
+      "article_count": 3,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "The New York Times",
+      "avg_sentiment": -0.183,
+      "article_count": 3,
+      "sentiment_label": "Negative"
     },
     {
       "source": "The Verge",
-      "avg_sentiment": 0.114,
-      "article_count": 2,
+      "avg_sentiment": 0.086,
+      "article_count": 3,
       "sentiment_label": "Positive"
+    },
+    {
+      "source": "The Guardian",
+      "avg_sentiment": -0.022,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
     }
   ],
   "articles": [
+    {
+      "headline": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05",
+      "sentiment_score": -0.939,
+      "sentiment_label": "Negative",
+      "confidence": 0.947
+    },
     {
       "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
       "source": "Reuters",
@@ -153,13 +168,13 @@
       "confidence": 0.885
     },
     {
-      "headline": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
-      "published": "2026-12-25T16:42:00",
-      "sentiment_score": -0.596,
+      "headline": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5",
+      "published": "2026-12-25T15:30:56",
+      "sentiment_score": -0.483,
       "sentiment_label": "Negative",
-      "confidence": 0.641
+      "confidence": 0.55
     },
     {
       "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -178,6 +193,33 @@
       "sentiment_score": -0.815,
       "sentiment_label": "Negative",
       "confidence": 0.854
+    },
+    {
+      "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "published": "2026-12-25T02:26:05Z",
+      "sentiment_score": -0.878,
+      "sentiment_label": "Negative",
+      "confidence": 0.912
+    },
+    {
+      "headline": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "published": "2026-12-25T01:00:01Z",
+      "sentiment_score": -0.207,
+      "sentiment_label": "Neutral",
+      "confidence": 0.68
+    },
+    {
+      "headline": "In defense of OpenAI's anti-capitalist poet AI agents | TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24T22:32:42Z",
+      "sentiment_score": -0.207,
+      "sentiment_label": "Neutral",
+      "confidence": 0.674
     },
     {
       "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
@@ -201,7 +243,7 @@
       "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "source": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
-      "published": "2026-12-24T19:09:46",
+      "published": "2026-12-24T18:30:55",
       "sentiment_score": -0.093,
       "sentiment_label": "Neutral",
       "confidence": 0.858
@@ -214,15 +256,6 @@
       "sentiment_score": -0.908,
       "sentiment_label": "Negative",
       "confidence": 0.92
-    },
-    {
-      "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "published": "2026-12-24T16:34:28Z",
-      "sentiment_score": 0.696,
-      "sentiment_label": "Positive",
-      "confidence": 0.709
     },
     {
       "headline": "Why tech made us feel insane this year | TechCrunch",
@@ -270,6 +303,15 @@
       "confidence": 0.648
     },
     {
+      "headline": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+      "published": "2026-12-24T10:03:38",
+      "sentiment_score": 0.028,
+      "sentiment_label": "Neutral",
+      "confidence": 0.916
+    },
+    {
       "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "source": "CNBC",
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -277,15 +319,6 @@
       "sentiment_score": 0.093,
       "sentiment_label": "Neutral",
       "confidence": 0.855
-    },
-    {
-      "headline": "Amazon Made One of the Year\u2019s Buzziest Movies\u2014Then Refused to Release It",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
-      "published": "2026-12-24T01:00:00",
-      "sentiment_score": -0.584,
-      "sentiment_label": "Negative",
-      "confidence": 0.607
     },
     {
       "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -306,6 +339,15 @@
       "confidence": 0.895
     },
     {
+      "headline": "AI copyright battles head into 2027 with key court rulings looming",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+      "published": "2026-12-23T11:35:43",
+      "sentiment_score": -0.527,
+      "sentiment_label": "Negative",
+      "confidence": 0.554
+    },
+    {
       "headline": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
@@ -313,15 +355,6 @@
       "sentiment_score": -0.04,
       "sentiment_label": "Neutral",
       "confidence": 0.815
-    },
-    {
-      "headline": "\u2018We were careful about his safety, but ChatGPT came from nowhere\u2019: why I am determined to talk about my son\u2019s death",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
-      "published": "2026-12-22T23:44:00",
-      "sentiment_score": -0.033,
-      "sentiment_label": "Neutral",
-      "confidence": 0.886
     },
     {
       "headline": "Tech Life",
@@ -396,13 +429,13 @@
       "confidence": 0.876
     },
     {
-      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33",
-      "sentiment_score": -0.098,
+      "headline": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+      "published": "2026-12-18T23:04:08",
+      "sentiment_score": 0.03,
       "sentiment_label": "Neutral",
-      "confidence": 0.834
+      "confidence": 0.939
     },
     {
       "headline": "OpenAI adds live video chat to ChatGPT",
