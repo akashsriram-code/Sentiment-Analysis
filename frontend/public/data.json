@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27T21:43:13.927780",
-  "total_articles": 27,
-  "overall_sentiment": -0.415,
+  "last_updated": "2026-12-28T03:56:28.243805",
+  "total_articles": 30,
+  "overall_sentiment": -0.347,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -51,12 +51,12 @@
     },
     {
       "date": "2026-12-21",
-      "avg_sentiment": -0.763,
-      "article_count": 3,
+      "avg_sentiment": -0.501,
+      "article_count": 1,
       "positive_count": 0,
-      "negative_count": 3,
+      "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.088
+      "moving_avg": -0.045
     },
     {
       "date": "2026-12-22",
@@ -65,7 +65,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.162
+      "moving_avg": -0.125
     },
     {
       "date": "2026-12-23",
@@ -74,7 +74,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.285
+      "moving_avg": -0.248
     },
     {
       "date": "2026-12-24",
@@ -83,7 +83,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.376
+      "moving_avg": -0.339
     },
     {
       "date": "2026-12-26",
@@ -92,23 +92,38 @@
       "positive_count": 0,
       "negative_count": 4,
       "neutral_count": 1,
-      "moving_avg": -0.485
+      "moving_avg": -0.448
     },
     {
       "date": "2026-12-27",
-      "avg_sentiment": -0.273,
-      "article_count": 6,
+      "avg_sentiment": -0.088,
+      "article_count": 5,
       "positive_count": 0,
-      "negative_count": 5,
-      "neutral_count": 1,
-      "moving_avg": -0.525
+      "negative_count": 3,
+      "neutral_count": 2,
+      "moving_avg": -0.461
+    },
+    {
+      "date": "2026-12-28",
+      "avg_sentiment": -0.363,
+      "article_count": 6,
+      "positive_count": 1,
+      "negative_count": 3,
+      "neutral_count": 2,
+      "moving_avg": -0.517
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.765,
-      "article_count": 10,
+      "avg_sentiment": -0.602,
+      "article_count": 11,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "Reuters",
+      "avg_sentiment": -0.345,
+      "article_count": 4,
       "sentiment_label": "Negative"
     },
     {
@@ -124,12 +139,6 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "Reuters",
-      "avg_sentiment": -0.221,
-      "article_count": 2,
-      "sentiment_label": "Negative"
-    },
-    {
       "source": "The Verge",
       "avg_sentiment": 0.09,
       "article_count": 2,
@@ -138,13 +147,58 @@
   ],
   "articles": [
     {
-      "headline": "France\u2019s Mistral AI Suffered Cyberattack in November, AFP Says",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
-      "published": "2026-12-27T19:46:03",
-      "sentiment_score": -0.733,
+      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58",
+      "sentiment_score": -0.919,
       "sentiment_label": "Negative",
-      "confidence": 0.754
+      "confidence": 0.932
+    },
+    {
+      "headline": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+      "published": "2026-12-28T02:28:57",
+      "sentiment_score": -0.014,
+      "sentiment_label": "Neutral",
+      "confidence": 0.927
+    },
+    {
+      "headline": "France's Mistral says security incident hit sandboxes",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+      "published": "2026-12-28T02:10:14",
+      "sentiment_score": -0.925,
+      "sentiment_label": "Negative",
+      "confidence": 0.936
+    },
+    {
+      "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "published": "2026-12-28T00:35:21",
+      "sentiment_score": -0.439,
+      "sentiment_label": "Negative",
+      "confidence": 0.48
+    },
+    {
+      "headline": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
+      "published": "2026-12-28T00:20:31",
+      "sentiment_score": -0.016,
+      "sentiment_label": "Neutral",
+      "confidence": 0.893
+    },
+    {
+      "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:20:31",
+      "sentiment_score": 0.135,
+      "sentiment_label": "Neutral",
+      "confidence": 0.831
     },
     {
       "headline": "Britain\u2019s safeguards against AI attacks are too weak | Letters",
@@ -183,13 +237,13 @@
       "confidence": 0.86
     },
     {
-      "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-      "published": "2026-12-27T05:35:44",
-      "sentiment_score": -0.439,
-      "sentiment_label": "Negative",
-      "confidence": 0.48
+      "headline": "BBC correspondents' look ahead to 2027",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/programmes/p0pvv258",
+      "published": "2026-12-27T01:30:00Z",
+      "sentiment_score": 0.026,
+      "sentiment_label": "Neutral",
+      "confidence": 0.93
     },
     {
       "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering | TechCrunch",
@@ -307,24 +361,6 @@
       "sentiment_score": -0.501,
       "sentiment_label": "Negative",
       "confidence": 0.525
-    },
-    {
-      "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T20:46:23",
-      "sentiment_score": -0.933,
-      "sentiment_label": "Negative",
-      "confidence": 0.943
-    },
-    {
-      "headline": "China vows measures against US laws to restrict AI chip exports",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41",
-      "sentiment_score": -0.854,
-      "sentiment_label": "Negative",
-      "confidence": 0.876
     },
     {
       "headline": "ChatGPT\u2019s Skydive voice control is now on Windows",
