@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T01:36:33.101760",
-  "total_articles": 28,
-  "overall_sentiment": -0.224,
+  "last_updated": "2026-12-29T14:14:47.322283",
+  "total_articles": 33,
+  "overall_sentiment": -0.176,
   "overall_label": "Negative",
   "daily_stats": [
     {
@@ -14,13 +14,22 @@
       "moving_avg": 0.007
     },
     {
+      "date": "2026-10-29",
+      "avg_sentiment": 0.044,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": 0.026
+    },
+    {
       "date": "2026-12-14",
       "avg_sentiment": 0.15,
       "article_count": 1,
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.078
+      "moving_avg": 0.067
     },
     {
       "date": "2026-12-16",
@@ -29,16 +38,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 2,
-      "moving_avg": 0.053
-    },
-    {
-      "date": "2026-12-21",
-      "avg_sentiment": -0.501,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 1,
-      "neutral_count": 0,
-      "moving_avg": -0.085
+      "moving_avg": 0.051
     },
     {
       "date": "2026-12-22",
@@ -47,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 1,
-      "moving_avg": -0.19
+      "moving_avg": -0.081
     },
     {
       "date": "2026-12-23",
@@ -56,7 +56,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.3
+      "moving_avg": -0.21
     },
     {
       "date": "2026-12-24",
@@ -65,77 +65,128 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 0,
-      "moving_avg": -0.382
+      "moving_avg": -0.305
     },
     {
       "date": "2026-12-26",
-      "avg_sentiment": -0.589,
-      "article_count": 3,
-      "positive_count": 0,
-      "negative_count": 2,
-      "neutral_count": 1,
-      "moving_avg": -0.468
+      "avg_sentiment": -0.434,
+      "article_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "moving_avg": -0.368
     },
     {
       "date": "2026-12-27",
-      "avg_sentiment": 0.055,
-      "article_count": 8,
+      "avg_sentiment": 0.158,
+      "article_count": 5,
       "positive_count": 3,
-      "negative_count": 2,
-      "neutral_count": 3,
-      "moving_avg": -0.481
+      "negative_count": 0,
+      "neutral_count": 2,
+      "moving_avg": -0.351
     },
     {
       "date": "2026-12-28",
-      "avg_sentiment": -0.028,
-      "article_count": 6,
-      "positive_count": 3,
+      "avg_sentiment": -0.116,
+      "article_count": 12,
+      "positive_count": 5,
+      "negative_count": 4,
+      "neutral_count": 3,
+      "moving_avg": -0.389
+    },
+    {
+      "date": "2026-12-29",
+      "avg_sentiment": -0.035,
+      "article_count": 3,
+      "positive_count": 1,
       "negative_count": 1,
-      "neutral_count": 2,
-      "moving_avg": -0.486
+      "neutral_count": 1,
+      "moving_avg": -0.395
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.665,
-      "article_count": 10,
+      "avg_sentiment": -0.683,
+      "article_count": 9,
+      "sentiment_label": "Negative"
+    },
+    {
+      "source": "The Guardian",
+      "avg_sentiment": -0.016,
+      "article_count": 3,
+      "sentiment_label": "Neutral"
+    },
+    {
+      "source": "Wired",
+      "avg_sentiment": -0.132,
+      "article_count": 3,
       "sentiment_label": "Negative"
     },
     {
       "source": "TechCrunch",
-      "avg_sentiment": -0.166,
-      "article_count": 4,
-      "sentiment_label": "Negative"
+      "avg_sentiment": 0.071,
+      "article_count": 3,
+      "sentiment_label": "Positive"
+    },
+    {
+      "source": "The Verge",
+      "avg_sentiment": 0.119,
+      "article_count": 2,
+      "sentiment_label": "Positive"
     },
     {
       "source": "Reuters",
       "avg_sentiment": -0.009,
       "article_count": 2,
       "sentiment_label": "Neutral"
-    },
-    {
-      "source": "CNBC",
-      "avg_sentiment": -0.198,
-      "article_count": 2,
-      "sentiment_label": "Negative"
-    },
-    {
-      "source": "The Guardian",
-      "avg_sentiment": 0.032,
-      "article_count": 2,
-      "sentiment_label": "Neutral"
     }
   ],
   "articles": [
     {
-      "headline": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmp6QnR2dzgyVTNQSmFLVzlkMVAwdHpXeDhBa3dnVjc5RWc0M3hScWdncDlmV0FrMzdMWnRGMjdpUjVKODJiZTBoMzlvd05ydDkzTFVDQWZYWGV6cko2TTc4VkhodGFFNE4zQTBiT3VIX0tYcTRXQzRNcHkwSDJlbFlMVGNZdw?oc=5",
-      "published": "2026-12-28T17:08:17",
-      "sentiment_score": 0.004,
+      "headline": "Black Box: The Chatbots | 14 Days | Episode 2",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFRDRFpRYUJiODlOLW5WVGFpZHo1UVlOc0RHRk9XYTVDUGJxUFdvOVNvdUNkYXZITi1ycjJFMDNtVkJHanc4emlDZDVVeHoyX1lyMmh5UlJtWEhFOFNqdFRudkJ5TU5fN2V6S0FuTTdGUC04YU41MXF6XzdPM2FBMkxyQ1c1ZFBjbC04VzR5RE01dDdVX3Fid205S3l6dw?oc=5",
+      "published": "2026-12-29T14:00:00",
+      "sentiment_score": -0.134,
       "sentiment_label": "Neutral",
-      "confidence": 0.9
+      "confidence": 0.824
+    },
+    {
+      "headline": "New Year, New Laws: From A.I. Safety to Caps on Legislators\u2019 Pay",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb21KcnJTOUstS2tCTHlrSzV5aDNjcFZBcVhSZUJOZUpGRkJWeEFaenBYVkYteEx2QW9JUFVHLWdDSGlrbjFPeXBoS29OclhGR3hCd1BpMTI3UHJNQ2psTnhOMm9XRi1SdXRHNGl3WHRrczFOTEtfMHdENURBTzRUbEY1NlRsajdxTUs1QV9SRDM?oc=5",
+      "published": "2026-12-29T13:58:49",
+      "sentiment_score": 0.053,
+      "sentiment_label": "Neutral",
+      "confidence": 0.889
+    },
+    {
+      "headline": "Get Ready for AI in Your Brain",
+      "source": "WIRED",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdEtRaTBBM0pBZW9oZUVEazBtbkp2UEtMU1dHR0ZvZ1ZmOVI5cGpmQzZLVFhtQTNZNnpCb2F1VEMwUWd3Y0M5RWZyNi1CWEg2emRmNl9LNmQ5OW9OeFlIcjZ2UHFqanBfZnNMcl8tTHpySDVjTkhjWEVtdWlFOVF2Umxrbw?oc=5",
+      "published": "2026-12-29T11:00:00",
+      "sentiment_score": -0.024,
+      "sentiment_label": "Neutral",
+      "confidence": 0.929
+    },
+    {
+      "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "published": "2026-12-28T13:59:22Z",
+      "sentiment_score": 0.089,
+      "sentiment_label": "Neutral",
+      "confidence": 0.881
+    },
+    {
+      "headline": "From AI bets to oil shocks: turbulent 2026 in six charts",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "published": "2026-12-28T13:29:58Z",
+      "sentiment_score": -0.775,
+      "sentiment_label": "Negative",
+      "confidence": 0.866
     },
     {
       "headline": "STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand",
@@ -147,10 +198,55 @@
       "confidence": 0.586
     },
     {
+      "headline": "Leadership in the Intelligent Age is Evolving",
+      "source": "Time",
+      "link": "https://time.com/article/2026/12/28/leadership-in-the-intelligent-age-is-evolving/",
+      "published": "2026-12-28T12:00:06Z",
+      "sentiment_score": 0.113,
+      "sentiment_label": "Neutral",
+      "confidence": 0.843
+    },
+    {
+      "headline": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
+      "source": "Associated Press",
+      "link": "https://apnews.com/article/new-state-laws-ai-pets-guns-fa7200971424f0627078529a39015fab",
+      "published": "2026-12-28T11:00:00Z",
+      "sentiment_score": -0.255,
+      "sentiment_label": "Neutral",
+      "confidence": 0.663
+    },
+    {
+      "headline": "Carbon Removal\u2019s New Hero? Big Oil",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "published": "2026-12-28T11:00:00Z",
+      "sentiment_score": 0.047,
+      "sentiment_label": "Neutral",
+      "confidence": 0.504
+    },
+    {
+      "headline": "Math Drama Is Officially the Sexiest Drama",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "published": "2026-12-28T11:00:00Z",
+      "sentiment_score": 0.002,
+      "sentiment_label": "Neutral",
+      "confidence": 0.871
+    },
+    {
+      "headline": "The Most Dangerous People on the Internet in 2026",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "published": "2026-12-28T10:00:00Z",
+      "sentiment_score": -0.444,
+      "sentiment_label": "Neutral",
+      "confidence": 0.509
+    },
+    {
       "headline": "OpenAI\u2019s rocky road to IPO",
       "source": "Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
-      "published": "2026-12-28T05:00:11",
+      "published": "2026-12-28T05:01:44",
       "sentiment_score": 0.051,
       "sentiment_label": "Neutral",
       "confidence": 0.892
@@ -168,7 +264,7 @@
       "headline": "China submits draft AI bill to top legislature for first review, Xinhua reports",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
-      "published": "2026-12-28T02:28:57",
+      "published": "2026-12-28T02:27:00",
       "sentiment_score": -0.014,
       "sentiment_label": "Neutral",
       "confidence": 0.927
@@ -181,24 +277,6 @@
       "sentiment_score": 0.135,
       "sentiment_label": "Neutral",
       "confidence": 0.831
-    },
-    {
-      "headline": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "published": "2026-12-27T23:48:13Z",
-      "sentiment_score": -0.294,
-      "sentiment_label": "Neutral",
-      "confidence": 0.497
-    },
-    {
-      "headline": "Trump says he will let export-control bill become law without his signature",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "published": "2026-12-27T22:40:57Z",
-      "sentiment_score": -0.101,
-      "sentiment_label": "Neutral",
-      "confidence": 0.835
     },
     {
       "headline": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography | TechCrunch",
@@ -246,31 +324,13 @@
       "confidence": 0.807
     },
     {
-      "headline": "Vibe Printing Is the Future of Manufacturing",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "2026-12-27T11:00:00Z",
-      "sentiment_score": 0.048,
-      "sentiment_label": "Neutral",
-      "confidence": 0.918
-    },
-    {
-      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published": "2026-12-26T21:31:39Z",
-      "sentiment_score": -0.876,
-      "sentiment_label": "Negative",
-      "confidence": 0.89
-    },
-    {
-      "headline": "AI is everywhere. Why aren\u2019t more businesses embracing it?",
+      "headline": "AI is everywhere. Why aren\u2019t more businesses embracing it? | Eduardo Porter",
       "source": "The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
       "published": "2026-12-26T13:00:00",
-      "sentiment_score": 0.048,
+      "sentiment_score": 0.071,
       "sentiment_label": "Neutral",
-      "confidence": 0.916
+      "confidence": 0.898
     },
     {
       "headline": "German voice actors who fear being dubbed out of existence by AI",
@@ -336,15 +396,6 @@
       "confidence": 0.962
     },
     {
-      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:46:57",
-      "sentiment_score": -0.501,
-      "sentiment_label": "Negative",
-      "confidence": 0.525
-    },
-    {
       "headline": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
@@ -370,6 +421,15 @@
       "sentiment_score": 0.15,
       "sentiment_label": "Neutral",
       "confidence": 0.83
+    },
+    {
+      "headline": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
+      "source": "reutersinstitute.politics.ox.ac.uk",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZyaGxxZHMteEdPS2tOX3pscXc4blNSbWRTNDMtM0c0UUdfUFhydnY4VFBHakNTUUpsRjkyRWhURkpaa3V5cnE0VGlIeVF4eXd5MWVqeFJtQ2VfbXU4SXJROEhOcTR2VkptdkprNy1qN3JTZTdsMFdQOXYwWXBmMU44QU1uTkdBejItdE9EZkoxR2U4a1A1cGxpRHJiaC1sbjA3WndLTUQ3WXI3SkFYUHRyRjlzQThPS0F3UWRB?oc=5",
+      "published": "2026-10-29T07:00:00",
+      "sentiment_score": 0.044,
+      "sentiment_label": "Neutral",
+      "confidence": 0.928
     },
     {
       "headline": "Agentic AI vs. generative AI: The core differences",
