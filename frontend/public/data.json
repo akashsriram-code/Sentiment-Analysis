@@ -1,18 +1,9 @@
 {
-  "last_updated": "2026-12-31T22:59:15.038376",
-  "total_articles": 31,
-  "overall_sentiment": -0.308,
+  "last_updated": "2027-01-01T04:41:05.034670",
+  "total_articles": 33,
+  "overall_sentiment": -0.39,
   "overall_label": "Negative",
   "daily_stats": [
-    {
-      "date": "2026-09-01",
-      "avg_sentiment": 0.007,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "moving_avg": 0.007
-    },
     {
       "date": "2026-12-14",
       "avg_sentiment": 0.15,
@@ -20,16 +11,16 @@
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.078
+      "moving_avg": 0.15
     },
     {
       "date": "2026-12-16",
-      "avg_sentiment": 0.003,
-      "article_count": 2,
+      "avg_sentiment": 0.006,
+      "article_count": 3,
       "positive_count": 0,
       "negative_count": 0,
-      "neutral_count": 2,
-      "moving_avg": 0.053
+      "neutral_count": 3,
+      "moving_avg": 0.078
     },
     {
       "date": "2026-12-22",
@@ -38,7 +29,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": 0.043
+      "moving_avg": 0.056
     },
     {
       "date": "2026-12-23",
@@ -47,7 +38,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.137
+      "moving_avg": -0.172
     },
     {
       "date": "2026-12-24",
@@ -56,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 0,
-      "moving_avg": -0.26
+      "moving_avg": -0.312
     },
     {
       "date": "2026-12-26",
@@ -65,7 +56,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.357
+      "moving_avg": -0.417
     },
     {
       "date": "2026-12-28",
@@ -74,54 +65,60 @@
       "positive_count": 1,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.414
+      "moving_avg": -0.413
     },
     {
-      "date": "2026-12-29",
-      "avg_sentiment": 0.02,
+      "date": "2026-12-30",
+      "avg_sentiment": -0.267,
+      "article_count": 11,
+      "positive_count": 3,
+      "negative_count": 4,
+      "neutral_count": 4,
+      "moving_avg": -0.473
+    },
+    {
+      "date": "2026-12-31",
+      "avg_sentiment": -0.58,
+      "article_count": 10,
+      "positive_count": 1,
+      "negative_count": 8,
+      "neutral_count": 1,
+      "moving_avg": -0.557
+    },
+    {
+      "date": "2027-01-01",
+      "avg_sentiment": 0.013,
       "article_count": 1,
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": -0.432
-    },
-    {
-      "date": "2026-12-30",
-      "avg_sentiment": -0.304,
-      "article_count": 12,
-      "positive_count": 3,
-      "negative_count": 6,
-      "neutral_count": 3,
-      "moving_avg": -0.476
-    },
-    {
-      "date": "2026-12-31",
-      "avg_sentiment": -0.25,
-      "article_count": 7,
-      "positive_count": 1,
-      "negative_count": 3,
-      "neutral_count": 3,
-      "moving_avg": -0.513
+      "moving_avg": -0.556
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.527,
-      "article_count": 14,
+      "avg_sentiment": -0.554,
+      "article_count": 15,
       "sentiment_label": "Negative"
     },
     {
       "source": "CNBC",
-      "avg_sentiment": -0.088,
+      "avg_sentiment": -0.106,
       "article_count": 3,
       "sentiment_label": "Negative"
     },
     {
-      "source": "Reuters",
-      "avg_sentiment": 0.051,
-      "article_count": 2,
+      "source": "The Verge",
+      "avg_sentiment": 0.062,
+      "article_count": 3,
       "sentiment_label": "Positive"
+    },
+    {
+      "source": "Reuters",
+      "avg_sentiment": 0.035,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
     },
     {
       "source": "The Guardian",
@@ -130,25 +127,22 @@
       "sentiment_label": "Negative"
     },
     {
-      "source": "The Verge",
-      "avg_sentiment": 0.086,
-      "article_count": 2,
-      "sentiment_label": "Positive"
-    },
-    {
-      "source": "Wired",
-      "avg_sentiment": -0.194,
+      "source": "Bloomberg",
+      "avg_sentiment": -0.93,
       "article_count": 2,
       "sentiment_label": "Negative"
-    },
-    {
-      "source": "TechCrunch",
-      "avg_sentiment": 0.014,
-      "article_count": 2,
-      "sentiment_label": "Neutral"
     }
   ],
   "articles": [
+    {
+      "headline": "\u2018Oh well \u2014 back to watching AI work\u2019",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
+      "published": "2027-01-01T02:38:13",
+      "sentiment_score": 0.013,
+      "sentiment_label": "Neutral",
+      "confidence": 0.919
+    },
     {
       "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
       "source": "CNBC",
@@ -159,22 +153,13 @@
       "confidence": 0.883
     },
     {
-      "headline": "\u2018Oh well \u2014 back to watching AI work\u2019",
-      "source": "The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
-      "published": "2026-12-31T20:12:07",
-      "sentiment_score": 0.013,
-      "sentiment_label": "Neutral",
-      "confidence": 0.919
-    },
-    {
-      "headline": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+      "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
-      "published": "2026-12-31T19:20:59",
-      "sentiment_score": 0.106,
+      "published": "2026-12-31T20:26:07",
+      "sentiment_score": 0.074,
       "sentiment_label": "Neutral",
-      "confidence": 0.872
+      "confidence": 0.902
     },
     {
       "headline": "Black Box: The Chatbots | Life Raft | Episode 4",
@@ -186,13 +171,22 @@
       "confidence": 0.846
     },
     {
-      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
-      "published": "2026-12-31T10:01:21",
-      "sentiment_score": 0.026,
-      "sentiment_label": "Neutral",
-      "confidence": 0.915
+      "headline": "From Google to Samsung: Tracking cyberattacks, web outages",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+      "published": "2026-12-31T03:42:18Z",
+      "sentiment_score": -0.906,
+      "sentiment_label": "Negative",
+      "confidence": 0.917
+    },
+    {
+      "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "published": "2026-12-31T03:26:20Z",
+      "sentiment_score": -0.325,
+      "sentiment_label": "Negative",
+      "confidence": 0.521
     },
     {
       "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
@@ -204,6 +198,15 @@
       "confidence": 0.887
     },
     {
+      "headline": "Gold set for worst year since 2013 as war and rate hikes bite",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+      "published": "2026-12-31T02:16:28Z",
+      "sentiment_score": -0.954,
+      "sentiment_label": "Negative",
+      "confidence": 0.969
+    },
+    {
       "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -211,6 +214,24 @@
       "sentiment_score": -0.928,
       "sentiment_label": "Negative",
       "confidence": 0.936
+    },
+    {
+      "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "published": "2026-12-31T01:38:59Z",
+      "sentiment_score": -0.925,
+      "sentiment_label": "Negative",
+      "confidence": 0.933
+    },
+    {
+      "headline": "AI advances could weaken internet encryption, US agencies warn | CNN Business",
+      "source": "CNN",
+      "link": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+      "published": "2026-12-31T00:40:47Z",
+      "sentiment_score": -0.872,
+      "sentiment_label": "Negative",
+      "confidence": 0.898
     },
     {
       "headline": "Mums who pushed for online safety changes get New Year Honours",
@@ -240,15 +261,6 @@
       "confidence": 0.806
     },
     {
-      "headline": "Google says the Gemini hack was material. It hasn\u2019t said why",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "published": "2026-12-30T17:20:35Z",
-      "sentiment_score": -0.271,
-      "sentiment_label": "Neutral",
-      "confidence": 0.663
-    },
-    {
       "headline": "2026: a year in art on The Verge",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1063368/art-2026-best",
@@ -267,13 +279,13 @@
       "confidence": 0.916
     },
     {
-      "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "published": "2026-12-30T11:00:00Z",
-      "sentiment_score": -0.487,
-      "sentiment_label": "Negative",
-      "confidence": 0.509
+      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "published": "2026-12-30T15:27:25",
+      "sentiment_score": -0.044,
+      "sentiment_label": "Neutral",
+      "confidence": 0.896
     },
     {
       "headline": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -319,15 +331,6 @@
       "sentiment_score": 0.035,
       "sentiment_label": "Neutral",
       "confidence": 0.914
-    },
-    {
-      "headline": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published": "2026-12-29T16:05:00Z",
-      "sentiment_score": 0.02,
-      "sentiment_label": "Neutral",
-      "confidence": 0.933
     },
     {
       "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -411,6 +414,15 @@
       "confidence": 0.939
     },
     {
+      "headline": "Photoshop and Lightroom will let you disable generative AI",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5",
+      "published": "2026-12-16T08:00:00",
+      "sentiment_score": 0.013,
+      "sentiment_label": "Neutral",
+      "confidence": 0.942
+    },
+    {
       "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "source": "The Verge",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRER5R2pFLVBjUXdlOGpGYURoNXREVnVjZzhtMG1lYllUcDI0QmQwRmNCYWJEUTcwSV9Tc3p4M3B3ZDZJd3Jfc1NNR2tmRXJKcW5PXzlFOVIyeWZ2RGwyclF5M0h2cFdTOU5CTVVwU2pxcGlEQVJqQTd6VmJjTjV6cThoVGYyVGRiMFZHVTFRV3hjQk9xeF9nOTBzaw?oc=5",
@@ -418,15 +430,6 @@
       "sentiment_score": 0.15,
       "sentiment_label": "Neutral",
       "confidence": 0.83
-    },
-    {
-      "headline": "Agentic AI vs. generative AI: The core differences",
-      "source": "Thomson Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGlqYVlXZFV2UUhxazJNSlBEY0NBbmxLOGRnVHRMaXVVOUFxZlV2d2NLTzNHTjVlWFhwc0UxUko4dUV3M2JSNzJ3RkJTaFhnSkh4TF9qQzJ4VXF4RDVYVG5QTTBEQ2xJcmJFNzctSnpSMjcxZ05SMGZGS25lbmFhSDJZck1Ia0JnNUxpZEZ3YnZwNE5tYjFqeW5lZVIyc3VPYlE?oc=5",
-      "published": "2026-09-01T07:00:00",
-      "sentiment_score": 0.007,
-      "sentiment_label": "Neutral",
-      "confidence": 0.901
     }
   ]
 }
