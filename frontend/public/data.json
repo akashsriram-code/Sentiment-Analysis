@@ -1,9 +1,27 @@
 {
-  "last_updated": "2027-01-01T23:01:58.327996",
-  "total_articles": 25,
-  "overall_sentiment": -0.276,
+  "last_updated": "2027-01-02T04:04:44.484861",
+  "total_articles": 34,
+  "overall_sentiment": -0.186,
   "overall_label": "Negative",
   "daily_stats": [
+    {
+      "date": "2026-09-01",
+      "avg_sentiment": 0.007,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": 0.007
+    },
+    {
+      "date": "2026-10-29",
+      "avg_sentiment": 0.044,
+      "article_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "moving_avg": 0.026
+    },
     {
       "date": "2026-12-14",
       "avg_sentiment": 0.15,
@@ -11,7 +29,7 @@
       "positive_count": 1,
       "negative_count": 0,
       "neutral_count": 0,
-      "moving_avg": 0.15
+      "moving_avg": 0.067
     },
     {
       "date": "2026-12-16",
@@ -20,7 +38,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 2,
-      "moving_avg": 0.076
+      "moving_avg": 0.051
     },
     {
       "date": "2026-12-22",
@@ -29,7 +47,7 @@
       "positive_count": 0,
       "negative_count": 0,
       "neutral_count": 1,
-      "moving_avg": 0.055
+      "moving_avg": 0.043
     },
     {
       "date": "2026-12-23",
@@ -38,7 +56,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.172
+      "moving_avg": -0.106
     },
     {
       "date": "2026-12-24",
@@ -47,7 +65,7 @@
       "positive_count": 0,
       "negative_count": 2,
       "neutral_count": 0,
-      "moving_avg": -0.313
+      "moving_avg": -0.216
     },
     {
       "date": "2026-12-26",
@@ -56,7 +74,7 @@
       "positive_count": 0,
       "negative_count": 1,
       "neutral_count": 0,
-      "moving_avg": -0.417
+      "moving_avg": -0.351
     },
     {
       "date": "2026-12-28",
@@ -78,28 +96,28 @@
     },
     {
       "date": "2026-12-31",
-      "avg_sentiment": -0.027,
-      "article_count": 8,
+      "avg_sentiment": -0.021,
+      "article_count": 9,
       "positive_count": 3,
       "negative_count": 3,
-      "neutral_count": 2,
-      "moving_avg": -0.499
+      "neutral_count": 3,
+      "moving_avg": -0.498
     },
     {
       "date": "2027-01-01",
-      "avg_sentiment": -0.024,
-      "article_count": 1,
-      "positive_count": 0,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "moving_avg": -0.504
+      "avg_sentiment": 0.068,
+      "article_count": 7,
+      "positive_count": 1,
+      "negative_count": 2,
+      "neutral_count": 4,
+      "moving_avg": -0.49
     }
   ],
   "source_stats": [
     {
       "source": "BBC News",
-      "avg_sentiment": -0.627,
-      "article_count": 11,
+      "avg_sentiment": -0.571,
+      "article_count": 12,
       "sentiment_label": "Negative"
     },
     {
@@ -109,10 +127,28 @@
       "sentiment_label": "Positive"
     },
     {
+      "source": "The Guardian",
+      "avg_sentiment": -0.081,
+      "article_count": 3,
+      "sentiment_label": "Negative"
+    },
+    {
       "source": "CNBC",
       "avg_sentiment": 0.3,
       "article_count": 3,
       "sentiment_label": "Positive"
+    },
+    {
+      "source": "The New York Times",
+      "avg_sentiment": -0.048,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
+    },
+    {
+      "source": "The Washington Post",
+      "avg_sentiment": 0.024,
+      "article_count": 2,
+      "sentiment_label": "Neutral"
     },
     {
       "source": "The Verge",
@@ -123,13 +159,67 @@
   ],
   "articles": [
     {
-      "headline": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "headline": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On.",
       "source": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5",
       "published": "2027-01-01T22:47:56",
-      "sentiment_score": -0.024,
+      "sentiment_score": -0.122,
       "sentiment_label": "Neutral",
-      "confidence": 0.908
+      "confidence": 0.817
+    },
+    {
+      "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "published": "2027-01-01T22:41:00",
+      "sentiment_score": 0.662,
+      "sentiment_label": "Positive",
+      "confidence": 0.697
+    },
+    {
+      "headline": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+      "published": "2027-01-01T20:08:00",
+      "sentiment_score": -0.127,
+      "sentiment_label": "Neutral",
+      "confidence": 0.708
+    },
+    {
+      "headline": "Analysis | The most useful things to do with AI without giving in to the slop and doom",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
+      "published": "2027-01-01T18:00:00",
+      "sentiment_score": 0.034,
+      "sentiment_label": "Neutral",
+      "confidence": 0.922
+    },
+    {
+      "headline": "Man-made viruses, weight-loss jabs and AI diagnostics \u2013 my health predictions for 2027 | Devi Sridhar",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
+      "published": "2027-01-01T17:35:00",
+      "sentiment_score": -0.032,
+      "sentiment_label": "Neutral",
+      "confidence": 0.892
+    },
+    {
+      "headline": "\u2018Oh well \u2014 back to watching AI work\u2019",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
+      "published": "2027-01-01T02:38:13",
+      "sentiment_score": 0.013,
+      "sentiment_label": "Neutral",
+      "confidence": 0.919
+    },
+    {
+      "headline": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
+      "published": "2027-01-01T00:23:20Z",
+      "sentiment_score": 0.045,
+      "sentiment_label": "Neutral",
+      "confidence": 0.837
     },
     {
       "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -184,6 +274,15 @@
       "sentiment_score": 0.039,
       "sentiment_label": "Neutral",
       "confidence": 0.91
+    },
+    {
+      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
+      "published": "2026-12-31T10:01:21",
+      "sentiment_score": 0.026,
+      "sentiment_label": "Neutral",
+      "confidence": 0.915
     },
     {
       "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
@@ -346,6 +445,24 @@
       "sentiment_score": 0.15,
       "sentiment_label": "Neutral",
       "confidence": 0.83
+    },
+    {
+      "headline": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
+      "source": "reutersinstitute.politics.ox.ac.uk",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZyaGxxZHMteEdPS2tOX3pscXc4blNSbWRTNDMtM0c0UUdfUFhydnY4VFBHakNTUUpsRjkyRWhURkpaa3V5cnE0VGlIeVF4eXd5MWVqeFJtQ2VfbXU4SXJROEhOcTR2VkptdkprNy1qN3JTZTdsMFdQOXYwWXBmMU44QU1uTkdBejItdE9EZkoxR2U4a1A1cGxpRHJiaC1sbjA3WndLTUQ3WXI3SkFYUHRyRjlzQThPS0F3UWRB?oc=5",
+      "published": "2026-10-29T07:00:00",
+      "sentiment_score": 0.044,
+      "sentiment_label": "Neutral",
+      "confidence": 0.928
+    },
+    {
+      "headline": "Agentic AI vs. generative AI: The core differences",
+      "source": "Thomson Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGlqYVlXZFV2UUhxazJNSlBEY0NBbmxLOGRnVHRMaXVVOUFxZlV2d2NLTzNHTjVlWFhwc0UxUko4dUV3M2JSNzJ3RkJTaFhnSkh4TF9qQzJ4VXF4RDVYVG5QTTBEQ2xJcmJFNzctSnpSMjcxZ05SMGZGS25lbmFhSDJZck1Ia0JnNUxpZEZ3YnZwNE5tYjFqeW5lZVIyc3VPYlE?oc=5",
+      "published": "2026-09-01T07:00:00",
+      "sentiment_score": 0.007,
+      "sentiment_label": "Neutral",
+      "confidence": 0.901
     }
   ]
 }
